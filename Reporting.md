@@ -19,7 +19,6 @@ Distinguish between test methods within a long execution. Add personalized logic
 [screenshot]
 
 ## Get started
-
 ### Installation
 
 It is recommended to get started using a dependency management system such as [Maven](https://maven.apache.org/what-is-maven.html).
@@ -186,7 +185,6 @@ driver.quit();
 ```
 
 ## Jenkins
-
 You can add a dynamically generated link to the report for a given Jenkins job by using the [Groovy Postbuild Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+Postbuild+Plugin).
 
 The script should include the following code:
