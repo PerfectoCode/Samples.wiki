@@ -1,5 +1,3 @@
-# Perfecto Reporting
-
 Welcome to Perfecto Reporting
 
 ### Introduction
@@ -18,7 +16,7 @@ Distinguish between test methods within a long execution. Add personalized logic
 
 [screenshot]
 
-## Get started
+# Get started
 ### Installation
 
 It is recommended to get started using a dependency management system such as [Maven](https://maven.apache.org/what-is-maven.html).
@@ -184,7 +182,7 @@ System.out.println(reportiumClient.getLink());
 driver.quit();
 ```
 
-## Jenkins
+# Jenkins
 You can add a dynamically generated link to the report for a given Jenkins job by using the [Groovy Postbuild Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+Postbuild+Plugin).
 
 The script should include the following code:
