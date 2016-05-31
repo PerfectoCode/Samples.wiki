@@ -1,5 +1,4 @@
-# TestNG
-You can easily integrate Perfecto Reporting with a TestNG project. Integrate either -
+Easily integrate Perfecto Reporting with a TestNG project. Integrate either -
 * Existing TestNG project with minimal changes and generate a report that identifies the start and stop of each test, possibly incorporating Step annotations from third-party annotation tools.  
 * Use the full set of Reporting extensions to generate rich reports that include not only indicators of the start, steps, and stop test flags but also statistical data on the test results.  
 
