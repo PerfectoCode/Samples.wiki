@@ -185,7 +185,7 @@ System.out.println(reportiumClient.getLink());
 driver.quit();
 ```
 
-# Jenkins Plugin
+# Jenkins
 
 You can add a dynamically generated link to the report for a given Jenkins job by using the [Groovy Postbuild Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+Postbuild+Plugin).
 
