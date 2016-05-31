@@ -1,1 +1,1 @@
-Welcome to Perfecto Wiki!
+Welcome to the Perfecto Wiki!
