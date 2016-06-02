@@ -1,4 +1,6 @@
 * [Home](Home)
 * [Reporting](https://github.com/PerfectoCode/Samples/wiki/Reporting)
  * [Jenkins](https://github.com/PerfectoCode/Samples/wiki/Reporting#jenkins)
- * [TestNG](https://github.com/PerfectoCode/Samples/wiki/TestNG)
+ * [TestNG](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/testng.md)
+ * [JUnit](https://github.com/PerfectoCode/Samples/blob/master/Reporting/junit-sample/junit.md)
+ * [Third Party Annotations](https://github.com/PerfectoCode/Samples/wiki/Third-party-Annotations)
