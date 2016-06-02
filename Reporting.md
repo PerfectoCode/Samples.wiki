@@ -13,7 +13,7 @@ Distinguish between test methods within a long execution. Add personalized logic
 ** Currently available as a Private Beta
 
 - [Sample Projects](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
-- [Perfecto Community](https://community.perfectomobile.com/series/29482)
+- [Perfecto Community](https://community.perfectomobile.com)
 
 ![Example Report](https://github.com/PerfectoCode/Samples/blob/master/Reporting/ExampleReport.png)
 
