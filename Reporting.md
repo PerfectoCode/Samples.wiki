@@ -1,3 +1,5 @@
+# Perfecto Reporting
+
 Welcome to Perfecto Reporting
 
 ### Introduction
@@ -10,13 +12,11 @@ Distinguish between test methods within a long execution. Add personalized logic
 
 ** Currently available as a Private Beta
 
-- [Sample Projects]()
-- [Perfecto Community](https://community.perfectomobile.com/)
-- [Troubleshooting]()
+- [Sample Projects](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
+- [Perfecto Community](https://community.perfectomobile.com/series/29482)
+![Example Report](https://github.com/PerfectoCode/Samples/blob/master/Reporting/ExampleReport.png)
 
-[screenshot]
-
-# Get started
+## Get started
 ### Installation
 
 It is recommended to get started using a dependency management system such as [Maven](https://maven.apache.org/what-is-maven.html).
@@ -28,7 +28,8 @@ It is recommended to get started using a dependency management system such as [M
 3.	Create a Maven project.
 4.	Add the Perfecto Reporting plugin to your pom.xml file.
 
-    *Base pom.xml file including all required Perfecto dependencies is available [here](https://community.perfectomobile.com/posts/915224).
+    *Base *pom.xml* file including all required Perfecto dependencies is available [here](https://community.perfectomobile.com/posts/915224).<br/>
+	*Sample *pom.xml* file including reporting property and dependencies is available [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/pom.xml)
 
     ```xml
 <properties>
@@ -62,7 +63,7 @@ It is recommended to get started using a dependency management system such as [M
 **Creating the Reporting client**
 
 1.	Create the RemoteWebDriver.<br/>
-    Template available [here]().
+    Java Template available [here](https://github.com/PerfectoCode/Templates/blob/master/Selenium/Java/src/RemoteWebDriverTest.java).
 
     ```Java
 String browserName = "mobileOS";
@@ -182,7 +183,7 @@ System.out.println(reportiumClient.getLink());
 driver.quit();
 ```
 
-# Jenkins
+## Jenkins
 You can add a dynamically generated link to the report for a given Jenkins job by using the [Groovy Postbuild Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+Postbuild+Plugin).
 
 The script should include the following code:
