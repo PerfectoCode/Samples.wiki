@@ -57,6 +57,7 @@ Click [here](https://community.perfectomobile.com/series/26788/posts/1010021) fo
 </dependencies>
 ```
 </pre>
+
 ### Test Authoring
 
 **Creating the Reporting client**
