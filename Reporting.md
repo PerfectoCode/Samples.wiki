@@ -20,18 +20,16 @@ Distinguish between test methods within a long execution. Add personalized logic
 ## Get started
 ### Installation
 
-It is recommended to get started using a dependency management system such as [Maven](https://maven.apache.org/what-is-maven.html).
-
-*Click [here](https://community.perfectomobile.com/series/26788/posts/1010021) for a guide.
+It is recommended to get started using a dependency management system such as [Maven](https://maven.apache.org/what-is-maven.html).<br/>
+Click [here](https://community.perfectomobile.com/series/26788/posts/1010021) for a guide.
 
 1.	Download the [Perfecto plugin](https://www.perfectomobile.com/download-integrations).
 2.	Download [Maven](https://maven.apache.org/what-is-maven.html).
 3.	Create a Maven project.
-4.	Add the Perfecto Reporting plugin to your pom.xml file.
-
-    *Base *pom.xml* file including all required Perfecto dependencies is available [here](https://community.perfectomobile.com/posts/915224).<br/>
-	*Sample *pom.xml* file including reporting property and dependencies is available [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/pom.xml)
-
+4.	Add the Perfecto Reporting plugin to your pom.xml file.<br/>
+    Base *pom.xml* file including all required Perfecto dependencies is available [here](https://community.perfectomobile.com/posts/915224).<br/>
+	Sample *pom.xml* file including reporting property and dependencies is available [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/pom.xml).
+<pre>
     ```xml
 <properties>
     <!-- {latest-reporting-version} -->
@@ -58,7 +56,7 @@ It is recommended to get started using a dependency management system such as [M
     </dependency>
 </dependencies>
 ```
-
+</pre>
 ### Test Authoring
 
 **Creating the Reporting client**
