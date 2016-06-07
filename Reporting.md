@@ -1,5 +1,3 @@
-# Perfecto Reporting
-
 Welcome to Perfecto Reporting
 
 ### Introduction
