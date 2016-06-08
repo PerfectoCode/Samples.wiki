@@ -2,7 +2,7 @@ Welcome to Perfecto Reporting
 
 ### Introduction
 
-A multiple execution digital report, that enables quick navigation within your latest build execution. Get visibility of your test execution status and quickly identify potential problems with an aggregated report.
+Perfecto Reporting is a multiple execution digital report, that enables quick navigation within your latest build execution. Get visibility of your test execution status and quickly identify potential problems with an aggregated report.
 
 Hone-in and quickly explore your test results all within customized views, that includes logical steps and synced artifacts.
 
