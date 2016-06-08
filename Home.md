@@ -1,3 +1,5 @@
+![Perfecto](http://www.perfectomobile.com/sites/all/themes/perfecto/img/logo.png)
+
 Welcome to the PerfectoCode Wiki
 
 ### Introduction
