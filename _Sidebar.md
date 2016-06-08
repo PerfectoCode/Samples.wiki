@@ -1,6 +1,7 @@
 * [Home](Home)
  * [Samples](https://github.com/PerfectoCode/Samples)
  * [Templates](https://github.com/PerfectoCode/Templates)
+ * [Community](https://community.perfectomobile.com/)
 * [Reporting](https://github.com/PerfectoCode/Samples/wiki/Reporting)
  * [Jenkins](https://github.com/PerfectoCode/Samples/wiki/Reporting#jenkins)
  * [TestNG](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/testng.md)
