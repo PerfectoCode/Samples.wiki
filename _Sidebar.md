@@ -8,3 +8,4 @@
  * [TestNG](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/testng.md)
  * [JUnit](https://github.com/PerfectoCode/Samples/blob/master/Reporting/junit-sample/junit.md)
  * [Third Party Annotations](https://github.com/PerfectoCode/Samples/wiki/Third-party-Annotations)
+* [Templates](https://github.com/PerfectoCode/Templates)
