@@ -3,6 +3,7 @@
  * [Templates](https://github.com/PerfectoCode/Templates)
  * [Community](https://community.perfectomobile.com/)
 * [Reporting](https://github.com/PerfectoCode/Samples/wiki/Reporting)
+ * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
  * [Jenkins](https://github.com/PerfectoCode/Samples/wiki/Reporting#jenkins)
  * [TestNG](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/testng.md)
  * [JUnit](https://github.com/PerfectoCode/Samples/blob/master/Reporting/junit-sample/junit.md)
