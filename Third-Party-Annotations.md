@@ -21,6 +21,11 @@ For example, Allure annotations can be added as Steps into the report. This is s
                     <artifactId>aspectjweaver</artifactId>
                     <version>${aspectj.version}</version>
                 </dependency>
+                <dependency>
+                    <groupId>com.perfecto.reporting-sdk</groupId>
+                    <artifactId>reportium-java-annotations</artifactId>
+                    <version>${latest-reporting-version}</version>
+                </dependency>
             </dependencies>
         </plugin>
     </plugins>
