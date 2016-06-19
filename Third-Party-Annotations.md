@@ -1,5 +1,8 @@
 Perfecto reporting can access third-party tool annotations and include them into the report. 
-For example, Allure annotations can be added as Steps into the report. This is supported by specifying the Allure library as a plugin in the pom.xml file:
+For example, Allure @Step annotations can be added as test steps into the report. This is supported by adding the _reprotium-java-annotations_ dependency to your project and running with aspectj using the following configuration.
+
+Below is a Maven pom.xml example, additional download options are available here.
+
 ```
     <properties>
         <aspectj.version>1.8.9</aspectj.version>
