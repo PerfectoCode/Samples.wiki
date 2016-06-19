@@ -28,7 +28,7 @@ Click [here](https://community.perfectomobile.com/series/26788/posts/1010021) fo
     Base *pom.xml* file including all required Perfecto dependencies is available [here](https://community.perfectomobile.com/posts/915224).<br/>
 	Sample *pom.xml* file including reporting property and dependencies is available [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/pom.xml).
 <pre>
-    ```xml
+    ```
 <properties>
     <reportium-sdk.version>{latest-reporting-version}</reportium-sdk.version>
 </properties>
@@ -53,6 +53,7 @@ Click [here](https://community.perfectomobile.com/series/26788/posts/1010021) fo
     </dependency>
 </dependencies>
 ```
+
 </pre>
 
 ### Test Authoring
@@ -181,6 +182,8 @@ driver.quit();
 ```
 
 ## Jenkins
+**Adding a link to your report from within Jenkins**
+
 You can add a dynamically generated link to the report for a given Jenkins job by using the [Groovy Postbuild Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+Postbuild+Plugin).
 
 The script should include the following code:
@@ -193,3 +196,16 @@ summary = manager.createSummary("graph.gif")
 summary.appendText("<a href=\"https://reporting.perfectomobile.com/?TENANTID=10000001&jobName=${jobName}&jobNumber=${buildNumber}\">Perfecto Test Report</a>", false)
 
 ```
+
+**Grouping tests by job & build in Reporting**
+
+In order to view tests grouped by continuous integration system job and build, you need to provide the job name and build number into reporting as system variables.
+This will enable you to group your test executions in reporting first by job name and then by build number, providing you a complete overview of the build quality.
+
+If you are running your tests using Maven or Ivy, you need to add the following JVM parameters:
+
+> -Dreportium-job-name=${JOB_NAME} -Dreportium-job-number=${BUILD_NUMBER}
+
+![Example Report](https://github.com/PerfectoCode/Samples/blob/master/Reporting/JenkinsJobParams.png)
+
+![Example Report](https://github.com/PerfectoCode/Samples/blob/master/Reporting/ReportingGroupByJob.png)
