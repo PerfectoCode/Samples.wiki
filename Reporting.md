@@ -31,7 +31,7 @@ Click [here](https://community.perfectomobile.com/series/26788/posts/1010021) fo
     ```xml
 <properties>
     <!-- {latest-reporting-version} -->
-    <reportium-sdk.version>0.0.7</reportium-sdk.version>
+    <reportium-sdk.version>{latest-allure-version}</reportium-sdk.version>
 </properties>
 <repositories>
     <repository>
