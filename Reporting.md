@@ -206,8 +206,6 @@ If you are running your tests using Maven or Ivy, you need to add the following 
 
 > -Dreportium-job-name=${JOB_NAME} -Dreportium-job-number=${BUILD_NUMBER}
 
-![Example Report](https://github.com/PerfectoCode/Samples/blob/master/Reporting/JenkinsJobParams.png)
+![Add Jenkins Job Parameters for Reporting](https://github.com/PerfectoCode/Samples/blob/master/Reporting/JenkinsJobParams.png)
 
-
-![Example Report](https://github.com/PerfectoCode/Samples/blob/master/Reporting/ReportingGroupByJob.png)
-
+![GroupBy Job in Reporting](https://github.com/PerfectoCode/Samples/blob/master/Reporting/ReportingGroupByJob.png)
