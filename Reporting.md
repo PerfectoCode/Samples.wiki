@@ -208,4 +208,4 @@ If you are running your tests using Maven or Ivy, you need to add the following 
 
 ![Add Jenkins Job Parameters for Reporting](https://github.com/PerfectoCode/Samples/blob/master/Reporting/JenkinsJobParams.png)
 
-![GroupBy Job in Reporting](https://github.com/PerfectoCode/Samples/blob/master/Reporting/ReportingGroupByJob.png)
+![GroupBy Job in Reporting](https://github.com/PerfectoCode/Samples/blob/master/Reporting/ReportGroupByJob.png)
