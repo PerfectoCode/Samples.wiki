@@ -1,5 +1,9 @@
 ### Test Authoring
 
+## Quick Start
+
+Complete the below to easily get started with Reporting.
+
 **Import**
 
 Add the following import statements to the base test class:
@@ -13,6 +17,61 @@ import com.perfecto.reportium.model.Project;
 import com.perfecto.reportium.test.TestContext;
 import com.perfecto.reportium.test.result.TestResultFactory;
 ```
+
+**TestNG configuration methods**
+
+
+Create an instance of the ReportiumClient used to log test start/step/end events:
+
+```Java
+protected ReportiumClient reportiumClient;
+
+@BeforeClass(alwaysRun = true)
+public void baseBeforeClass() throws MalformedURLException {
+    // getDriver returns an instance of the WebDriver used in the test
+    reportiumClient = createReportiumClient(driver);
+}
+
+@AfterClass(alwaysRun = true)
+public void baseAfterClass() {
+    System.out.println("Report url = " + reportiumClient.getReportUrl());
+}
+
+@BeforeMethod(alwaysRun = true)
+public void beforeTest(Method method) {
+    String testName = method.getDeclaringClass().getName() + "::" + method.getName();
+    reportiumClient.testStart(testName, new TestContext());
+}
+
+@AfterMethod(alwaysRun = true)
+public void afterTest(ITestResult testResult) {
+    int status = testResult.getStatus();
+    switch (status) {
+        case ITestResult.FAILURE:
+            reportiumClient.testStop(TestResultFactory.createFailure("An error occurred", testResult.getThrowable()));
+            break;
+        case ITestResult.SUCCESS_PERCENTAGE_FAILURE:
+        case ITestResult.SUCCESS:
+            reportiumClient.testStop(TestResultFactory.createSuccess());
+            break;
+        case ITestResult.SKIP:
+            // Ignore
+            break;
+        default:
+            throw new ReportiumException("Unexpected status " + status);
+    }
+}
+
+private static ReportiumClient createReportiumClient (WebDriver driver) {
+    PerfectoExecutionContext perfectoExecutionContext = new PerfectoExecutionContext.PerfectoExecutionContextBuilder()
+            .withWebDriver(driver)
+            .build();
+    return new ReportiumClientFactory().createPerfectoReportiumClient(perfectoExecutionContext);
+}
+```
+## Additional Details
+
+Continue with the below for a more detailed understanding.
 
 **Creating the Reporting client**
 
