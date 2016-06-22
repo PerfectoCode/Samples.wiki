@@ -1,3 +1,19 @@
+### Test Authoring
+
+**Import**
+
+Add the following import statements to the base test class:
+
+```Java
+import com.perfecto.reportium.client.ReportiumClient;
+import com.perfecto.reportium.client.ReportiumClientFactory;
+import com.perfecto.reportium.exception.ReportiumException;
+import com.perfecto.reportium.model.PerfectoExecutionContext;
+import com.perfecto.reportium.model.Project;
+import com.perfecto.reportium.test.TestContext;
+import com.perfecto.reportium.test.result.TestResultFactory;
+```
+
 **Creating the Reporting client**
 
 1.	Create the RemoteWebDriver.<br/>
