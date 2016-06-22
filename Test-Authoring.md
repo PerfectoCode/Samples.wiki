@@ -1,0 +1,122 @@
+**Creating the Reporting client**
+
+1.	Create the RemoteWebDriver.<br/>
+    Java Template available [here](https://github.com/PerfectoCode/Templates/blob/master/Selenium/Java/src/RemoteWebDriverTest.java).
+
+    ```Java
+String browserName = "mobileOS";
+DesiredCapabilities capabilities = new DesiredCapabilities(browserName, "", Platform.ANY);
+String host = "myHost.perfectomobile.com";
+capabilities.setCapability("user", "myUser");
+capabilities.setCapability("password", "myPassword");
+
+//TODO: Change your device ID
+capabilities.setCapability("deviceName", "12345");
+
+// Use the automationName capability to define the required framework - Appium (this is the default) or PerfectoMobile.
+// capabilities.setCapability("automationName", "PerfectoMobile");
+
+// Call this method if you want the script to share the devices with the Perfecto Lab plugin.
+PerfectoLabUtils.setExecutionIdCapability(capabilities, host);
+
+// Add a persona to your script (see https://community.perfectomobile.com/posts/1048047-available-personas)
+//capabilities.setCapability(WindTunnelUtils.WIND_TUNNEL_PERSONA_CAPABILITY, WindTunnelUtils.GEORGIA);
+
+// Name your script
+// capabilities.setCapability("scriptName", "RemoteWebDriverTest");
+
+RemoteWebDriver driver = new RemoteWebDriver(new URL("https://" + host + "/nexperience/perfectomobile/wd/hub"), capabilities);
+    ```
+
+2.	Create the Reporting client, and add 
+    Tags are used as a freestyle text that is used for filtering in the Reporting app.<br/>
+    For example: `.withContextTags("Regression")`<br/>
+    Template available [here]().
+
+    ```Java
+PerfectoExecutionContext perfectoExecutionContext = new PerfectoExecutionContext.PerfectoExecutionContextBuilder()
+        .withProject(new Project("Sample Reportium project", "1.0"))
+        .withContextTags("Regression")
+        .withWebDriver(driver)
+        .build();
+ReportiumClient reportiumClient = new ReportiumClientFactory().createPerfectoReportiumClient(perfectoExecutionContext);
+
+    ```
+
+
+**Starting a new test**
+
+```Java
+@Test
+public void myTest() {
+reportiumClient.testStart("myTest", new TestContext());
+…
+}
+
+```
+
+**Adding test steps**
+
+Separate your test into actions using *test steps*.
+
+```Java
+@Test
+       public void myTest() {
+       reportiumClient.testStart("myTest", new TestContext());
+
+       //test step – login to app
+reportiumClient.testStep("Login to application");
+       WebElement username = driver.findElement(By.id("username"));
+       Username.sendText("myUser");
+       Driver.findElement(By.name("submit")).click();
+
+       //test step – open a premium acct
+       reportiumClient.testStep("Open a premium account");
+       WebElement premiumAccount = driver.findElement(By.id("premium-account"));
+       assertTrue(premiumAccount.getText(), "PREMIUM");
+       premiumAccount.click();
+
+       reportiumClient.testStep("Transfer funds");
+       …
+       }
+
+```
+
+**Stopping the test**
+
+```Java
+@Test
+       public void myTest() {
+              reportiumClient.testStart("myTest", new TestContext());
+
+              try {
+                     reportiumClient.testStep("Login to application");
+                     WebElement username = driver.findElement(By.id("username"));
+                     Username.sendText("myUser");
+                     Driver.findElement(By.name("submit")).click();
+              
+                     reportiumClient.testStep("Open a premium account");
+                     WebElement premiumAccount = driver.findElement(By.id("premium-account"));
+                     assertTrue(premiumAccount.getText(), "PREMIUM");
+                     premiumAccount.click();
+              
+                     reportiumClient.testStep("Transfer funds");
+                     …
+                     //stopping the test - success
+                     reportiumClient.testStop(TestResultFactory.createSuccess());
+              } catch (Throwable t) {
+                     //stopping the test - failure
+                     reportiumClient.testStop(TestResultFactory.createFailure(t.getMessage("Test stop failure."), t));
+              }
+       }
+
+```
+
+**Getting the report**
+
+To get the report link, make sure to call the reporting client before quitting the driver.
+
+```Java
+System.out.println(reportiumClient.getLink());
+driver.quit();
+```
