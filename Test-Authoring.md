@@ -2,6 +2,8 @@
 
 Complete the below to easily get started with Reporting.
 
+Click [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/testng-full/src/main/java/com/perfecto/reporting/sample/AbstractPerfectoSeleniumTestNG.java) for a complete sample.
+
 **Import**
 
 Add the following import statements to the base test class:
