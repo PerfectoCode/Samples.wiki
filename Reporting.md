@@ -18,12 +18,11 @@ Distinguish between test methods within a long execution. Add personalized logic
 ## Get started
 ### Installation
 
-It is recommended to get started using a dependency management system such as [Maven](https://maven.apache.org/what-is-maven.html).<br/>
-Click [here](https://community.perfectomobile.com/series/26788/posts/1010021) for a guide.
-
 1.	Download the [Perfecto plugin](https://www.perfectomobile.com/download-integrations).
 2.	[Download]() Reporting
 3.	[Integrate Reporting into your test](Test authoring)
+
+:information_source: It is recommended to get started using a dependency management system such as [Maven](https://maven.apache.org/what-is-maven.html). Click [here](https://community.perfectomobile.com/series/26788/posts/1010021) for a guide.
 
 ## Jenkins
 **Adding a link to your report from within Jenkins**
