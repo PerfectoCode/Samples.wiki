@@ -18,8 +18,8 @@ Distinguish between test methods within a long execution. Add personalized logic
 ## Get started
 ### Installation
 
-1.	Download the [Perfecto plugin](https://www.perfectomobile.com/download-integrations).
-2.	[Download](Download) Reporting
+1.	[Download the Perfecto plugin](https://www.perfectomobile.com/download-integrations).
+2.	[Download Reporting](Download)
 3.	[Integrate Reporting into your test](Test-Authoring)
 
 :information_source: It is recommended to get started using a dependency management system such as [Maven](https://maven.apache.org/what-is-maven.html). Click [here](https://community.perfectomobile.com/series/26788/posts/1010021) for a guide.
