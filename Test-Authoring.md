@@ -1,5 +1,3 @@
-### Test Authoring
-
 ## Quick Start
 
 Complete the below to easily get started with Reporting.
