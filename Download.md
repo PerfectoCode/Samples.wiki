@@ -17,11 +17,7 @@ Click on the latest version and download the `reportium-java-annotations-<versio
 3.	Add the Perfecto Reporting plugin to your pom.xml file.<br/>
     Base *pom.xml* file including all required Perfecto dependencies is available [here](https://community.perfectomobile.com/posts/915224).<br/>
 	Sample *pom.xml* file including reporting property and dependencies is available [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/pom.xml).
-
-```xml
-<properties>
-    <reportium-sdk.version>{latest-reporting-version}</reportium-sdk.version>
-</properties>
+    ```xml
 <repositories>
     <repository>
         <id>perfectomobile</id>
@@ -29,25 +25,28 @@ Click on the latest version and download the `reportium-java-annotations-<versio
         <url>http://repository-perfectomobile.forge.cloudbees.com/public</url>
     </repository>
 </repositories>
-<dependencies>
-    <!-- Reportium SDK -->
-    <dependency>
-        <groupId>com.perfecto.reporting-sdk</groupId>
-        <artifactId>reportium-java</artifactId>
-        <version>${reportium-sdk.version}</version>
-        </dependency>
-    <dependency>
-        <groupId>com.perfecto.reporting-sdk</groupId>
-        <artifactId>reportium-testng</artifactId>
-        <version>${reportium-sdk.version}</version>
-    </dependency>
-</dependencies>
+```
+4. Add the Reporting jar to your dependencies section:
+
+    ```xml
+<!-- Reportium SDK -->
+<dependency>
+    <groupId>com.perfecto.reporting-sdk</groupId>
+    <artifactId>reportium-java</artifactId>
+    <version>${reportium-sdk.version}</version>
+</dependency>
+
+<!-- Reportium SDK addition for Allure users -->
+<dependency>
+    <groupId>com.perfecto.reporting-sdk</groupId>
+    <artifactId>reportium-java-annotations</artifactId>
+    <version>${reportium-sdk.version}</version>
+</dependency>
 ```
 
 ## Ivy
 
-Update your Ivy settings with:
-
+Add Perfecto’s repository to your `ivysettings.xml`:
 ```xml
 <ivysettings>
     <settings defaultResolver="perfecto"/>
@@ -57,6 +56,15 @@ Update your Ivy settings with:
         <ibiblio name="perfecto" m2compatible="true" root="${perfecto-public}"/>
     </resolvers>
 </ivysettings>
+```
+
+
+Add Perfecto jars to `ivy.xml`:
+```xml
+<!-- Reportium SDK -->
+<dependency org="com.perfecto.reporting-sdk" name="reportium-java" rev="${reportium-sdk.version}"/>
+<!-- Reportium SDK addition for Allure users  -->
+<dependency org="com.perfecto.reporting-sdk" name="reportium-java-annotations" rev="${reportium-sdk.version}"/>
 ```
 
 ## Gradle
