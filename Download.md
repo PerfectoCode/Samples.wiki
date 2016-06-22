@@ -6,7 +6,7 @@ Direct download is available [here](https://repository-perfectomobile.forge.clou
 
 Click on the latest version and download the `reportium-java-<version>.jar` file and add to your classpath.
 
-**Allure annotations**
+:information_source: **Allure annotations**
 
 If you are using Allure annotations download an additional artifact from [here](https://repository-perfectomobile.forge.cloudbees.com/public/com/perfecto/reporting-sdk/reportium-java-annotations/).
 
