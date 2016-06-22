@@ -2,7 +2,7 @@
  * [Samples](https://github.com/PerfectoCode/Samples)
  * [Templates](https://github.com/PerfectoCode/Templates)
  * [Community](https://community.perfectomobile.com/)
-* [Reporting](https://github.com/PerfectoCode/Samples/wiki/Reporting)
+* [Reporting](Reporting)
  * [Download](Download)
      * [Direct download](Download#direct-download)
      * [Maven](Download#maven)
