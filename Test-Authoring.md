@@ -134,24 +134,24 @@ Separate your test into actions using *test steps*.
 
 ```Java
 @Test
-       public void myTest() {
-       reportiumClient.testStart("myTest", new TestContext());
+public void myTest() {
+reportiumClient.testStart("myTest", new TestContext());
 
-       //test step – login to app
+//test step – login to app
 reportiumClient.testStep("Login to application");
-       WebElement username = driver.findElement(By.id("username"));
-       Username.sendText("myUser");
-       Driver.findElement(By.name("submit")).click();
+WebElement username = driver.findElement(By.id("username"));
+Username.sendText("myUser");
+Driver.findElement(By.name("submit")).click();
 
-       //test step – open a premium acct
-       reportiumClient.testStep("Open a premium account");
-       WebElement premiumAccount = driver.findElement(By.id("premium-account"));
-       assertTrue(premiumAccount.getText(), "PREMIUM");
-       premiumAccount.click();
+//test step – open a premium acct
+reportiumClient.testStep("Open a premium account");
+WebElement premiumAccount = driver.findElement(By.id("premium-account"));
+assertTrue(premiumAccount.getText(), "PREMIUM");
+premiumAccount.click();
 
-       reportiumClient.testStep("Transfer funds");
-       …
-       }
+reportiumClient.testStep("Transfer funds");
+…
+}
 
 ```
 
@@ -159,29 +159,29 @@ reportiumClient.testStep("Login to application");
 
 ```Java
 @Test
-       public void myTest() {
-              reportiumClient.testStart("myTest", new TestContext());
+public void myTest() {
+       reportiumClient.testStart("myTest", new TestContext());
 
-              try {
-                     reportiumClient.testStep("Login to application");
-                     WebElement username = driver.findElement(By.id("username"));
-                     Username.sendText("myUser");
-                     Driver.findElement(By.name("submit")).click();
-              
-                     reportiumClient.testStep("Open a premium account");
-                     WebElement premiumAccount = driver.findElement(By.id("premium-account"));
-                     assertTrue(premiumAccount.getText(), "PREMIUM");
-                     premiumAccount.click();
-              
-                     reportiumClient.testStep("Transfer funds");
-                     …
-                     //stopping the test - success
-                     reportiumClient.testStop(TestResultFactory.createSuccess());
-              } catch (Throwable t) {
-                     //stopping the test - failure
-                     reportiumClient.testStop(TestResultFactory.createFailure(t.getMessage("Test stop failure."), t));
-              }
+       try {
+              reportiumClient.testStep("Login to application");
+              WebElement username = driver.findElement(By.id("username"));
+              Username.sendText("myUser");
+              Driver.findElement(By.name("submit")).click();
+
+              reportiumClient.testStep("Open a premium account");
+              WebElement premiumAccount = driver.findElement(By.id("premium-account"));
+              assertTrue(premiumAccount.getText(), "PREMIUM");
+              premiumAccount.click();
+
+              reportiumClient.testStep("Transfer funds");
+              …
+              //stopping the test - success
+              reportiumClient.testStop(TestResultFactory.createSuccess());
+       } catch (Throwable t) {
+              //stopping the test - failure
+              reportiumClient.testStop(TestResultFactory.createFailure(t.getMessage("Test stop failure."), t));
        }
+}
 
 ```
 
