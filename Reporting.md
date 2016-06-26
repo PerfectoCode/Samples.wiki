@@ -36,7 +36,7 @@ jobName = manager.build.getProject().getName()
 buildNumber = manager.build.getNumber()
 
 summary = manager.createSummary("graph.gif")
-summary.appendText("<a href=\"https://reporting.perfectomobile.com/?TENANTID=10000001&jobName[0]=${jobName}&jobNumber[0]=${buildNumber}\">Perfecto Test Report</a>", false)
+summary.appendText("<a href=\"https://reporting.perfectomobile.com/?TENANTID=10000001&jobName=${jobName}&jobNumber=${buildNumber}\">Perfecto Test Report</a>", false)
 
 ```
 
@@ -51,4 +51,4 @@ If you are running your tests using Maven or Ivy, you need to add the following 
 
 ![Add Jenkins Job Parameters for Reporting](https://github.com/PerfectoCode/Samples/blob/master/Reporting/JenkinsJobParams.png)
 
-![GroupBy Job in Reporting](https://github.com/PerfectoCode/Samples/blob/master/Reporting/ReportingGroupByJob.png)
+![GroupBy Job in Reporting](https://github.com/PerfectoCode/Samples/blob/master/Reporting/ReportGroupByJob.png)
