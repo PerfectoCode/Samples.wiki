@@ -10,7 +10,7 @@
      * [Gradle](Download#gradle)
  * [Test Authoring](Test-Authoring)
  * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
- * [Jenkins](https://github.com/PerfectoCode/Samples/wiki/Reporting#jenkins)
+ * [Jenkins](Jenkins)
  * [TestNG](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample)
  * [JUnit](https://github.com/PerfectoCode/Samples/blob/master/Reporting/junit-sample)
  * [Third Party Annotations](https://github.com/PerfectoCode/Samples/wiki/Third-party-Annotations)
