@@ -14,21 +14,21 @@ Click on the latest version and download the `reportium-java-annotations-<versio
 
 1. Download [Maven](https://maven.apache.org/what-is-maven.html).
 2.	Create a Maven project.
-3.	Add the Perfecto Reporting plugin to your pom.xml file.<br/>
-    Base *pom.xml* file including all required Perfecto dependencies is available [here](https://community.perfectomobile.com/posts/915224).<br/>
+3.	Update your pom.xml file.<br/>
 	Sample *pom.xml* file including reporting property and dependencies is available [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/pom.xml).
-    ```xml
-<repositories>
-    <repository>
-        <id>perfectomobile</id>
-        <name>Perfecto mobile</name>
-        <url>http://repository-perfectomobile.forge.cloudbees.com/public</url>
-    </repository>
-</repositories>
-```
-4. Add the Reporting jar to your dependencies section:
+    Instructions on working with Maven are available [here](https://community.perfectomobile.com/posts/915224).<br/>
 
-    ```xml
+    Add the Perfecto repository & the reporting dependencies:
+
+```xml
+<repository>
+    <id>perfectomobile</id>
+    <name>Perfecto mobile</name>
+    <url>http://repository-perfectomobile.forge.cloudbees.com/public</url>
+</repository>
+
+...
+
 <!-- Reportium SDK -->
 <dependency>
     <groupId>com.perfecto.reporting-sdk</groupId>
