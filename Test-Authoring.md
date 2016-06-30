@@ -194,9 +194,8 @@ public void myTest() {
 
 **Getting the report**
 
-To get the report link, make sure to call the reporting client before quitting the driver.
+Get the report link by calling the reporting client.
 
 ```Java
 System.out.println(reportiumClient.getReportUrl());
-driver.quit();
 ```
