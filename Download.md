@@ -1,4 +1,4 @@
-The following describes the available Reporting download paths, including direct jar download, Maven, Ivy, and Gradle.
+Select one of the following available Reporting download paths described below.
 
 ## Direct Download
 
