@@ -26,7 +26,7 @@ Create an instance of the ReportiumClient used to log test start/step/end events
 ```Java
 protected ReportiumClient reportiumClient;
 
-@BeforeClass(alwaysRun = true)
+(alwaysRun = true)
 public void baseBeforeClass() throws MalformedURLException {
     // getDriver returns an instance of the WebDriver used in the test
     reportiumClient = createReportiumClient(driver);
@@ -34,17 +34,20 @@ public void baseBeforeClass() throws MalformedURLException {
 
 @AfterClass(alwaysRun = true)
 public void baseAfterClass() {
+    // Print the report url to the console
     System.out.println("Report url = " + reportiumClient.getReportUrl());
 }
 
 @BeforeMethod(alwaysRun = true)
 public void beforeTest(Method method) {
-    String testName = method.getDeclaringClass().getName() + "::" + method.getName();
+    // Automatically report the test name to Perfecto reporting using the test class and method name
+    String testName = method.getDeclaringClass().getSimpleName() + "::" + method.getName();
     reportiumClient.testStart(testName, new TestContext());
 }
 
 @AfterMethod(alwaysRun = true)
 public void afterTest(ITestResult testResult) {
+    // Automatically report the test result to Perfecto reporting
     int status = testResult.getStatus();
     switch (status) {
         case ITestResult.FAILURE:
@@ -63,6 +66,7 @@ public void afterTest(ITestResult testResult) {
 }
 
 private static ReportiumClient createReportiumClient (WebDriver driver) {
+    // Create a new instance of the Perfecto reporting client
     PerfectoExecutionContext perfectoExecutionContext = new PerfectoExecutionContext.PerfectoExecutionContextBuilder()
             .withWebDriver(driver)
             .build();
@@ -71,7 +75,8 @@ private static ReportiumClient createReportiumClient (WebDriver driver) {
 ```
 ## Additional Details
 
-Continue with the below for a more detailed understanding.
+Continue with the below snippets for an additional sample without using context methods.
+
 
 **Creating the Reporting client**
 
