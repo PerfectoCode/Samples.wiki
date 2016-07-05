@@ -2,7 +2,7 @@
 
 Complete the below to easily get started with Reporting.
 
-Click [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/testng-full/src/main/java/com/perfecto/reporting/sample/AbstractPerfectoSeleniumTestNG.java) for a complete sample.
+:information_source: Click [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/testng-full/src/main/java/com/perfecto/reporting/sample/AbstractPerfectoSeleniumTestNG.java) for a complete sample.
 
 **Import**
 
@@ -26,7 +26,7 @@ Create an instance of the ReportiumClient used to log test start/step/end events
 ```Java
 protected ReportiumClient reportiumClient;
 
-(alwaysRun = true)
+@BeforeClass(alwaysRun = true)
 public void baseBeforeClass() throws MalformedURLException {
     // getDriver returns an instance of the WebDriver used in the test
     reportiumClient = createReportiumClient(driver);
@@ -73,10 +73,11 @@ private static ReportiumClient createReportiumClient (WebDriver driver) {
     return new ReportiumClientFactory().createPerfectoReportiumClient(perfectoExecutionContext);
 }
 ```
-## Additional Details
+## Additional Sample
 
-Continue with the below snippets for an additional sample without using context methods.
+The below snippets include an additional sample without using context methods.
 
+:information_source: Click [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/main-sample/test-after-reporting/src/main/java/com/perfectomobile/appTest/App.java) for a complete sample.
 
 **Creating the Reporting client**
 
