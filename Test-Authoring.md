@@ -198,5 +198,9 @@ public void myTest() {
 Get the report link by calling the reporting client.
 
 ```Java
-System.out.println(reportiumClient.getReportUrl());
+String reportURL = reportiumClient.getReportUrl();
+System.out.println("Report URL - " + reportURL);
+if (Desktop.isDesktopSupported()) {
+	Desktop.getDesktop().browse(new URI(reportURL));
+}
 ```
