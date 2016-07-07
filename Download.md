@@ -4,7 +4,7 @@ Once completed, continue to [Test Authoring](https://github.com/PerfectoCode/Sam
 
 ## Direct Download
 
-Direct download is available [here](https://repository-perfectomobile.forge.cloudbees.com/public/com/perfecto/reporting-sdk/reportium-java/).
+:arrow_down: Direct download is available [here](https://repository-perfectomobile.forge.cloudbees.com/public/com/perfecto/reporting-sdk/reportium-java/).
 
 Click on the latest version and download the `reportium-java-<version>.jar` file and add to your classpath.
 
