@@ -14,8 +14,7 @@ Distinguish between test methods within a long execution. Add personalized logic
 - [Sample Projects](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
 - [Perfecto Community](https://community.perfectomobile.com)
 
-![Example Report](https://github.com/PerfectoCode/Samples/blob/master/Reporting/ExampleReport2.png)
-![Example Report](/img/ExampleReport2.png)
+![Example Report](https://github.com/PerfectoCode/Samples/wiki/img/ExampleReport2.png)
 
 ## Get started
 ### Installation
