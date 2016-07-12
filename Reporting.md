@@ -14,7 +14,7 @@ Distinguish between test methods within a long execution. Add personalized logic
 - [Sample Projects](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
 - [Perfecto Community](https://community.perfectomobile.com)
 
-![Example Report](https://github.com/PerfectoCode/Samples/wiki/img/ExampleReport2.png)
+
 
 ## Get started
 ### Installation
@@ -25,5 +25,7 @@ Distinguish between test methods within a long execution. Add personalized logic
 
 :information_source: It is recommended to get started using a dependency management system such as [Maven](https://maven.apache.org/what-is-maven.html). Click [here](https://community.perfectomobile.com/series/26788/posts/1010021) for a guide.
 
-<a href="https://www.youtube.com/watch?v=Ntu6w0RzYS0"><img src="https://i.ytimg.com/vi/Ntu6w0RzYS0/hqdefault.jpg?custom=true&w=196&h=110&stc=true&jpg444=true&jpgq=90&sp=68&sigh=Kjarx4s9RyVgp3DznVwzlvNqkj8" 
+:information_source: Click on the below image for a getting started video.
+
+<a href="https://www.youtube.com/watch?v=Ntu6w0RzYS0"><img src="https://github.com/PerfectoCode/Samples/wiki/img/ExampleReport2.png" 
 alt="Introduction to Perfecto Reporting"></a>
