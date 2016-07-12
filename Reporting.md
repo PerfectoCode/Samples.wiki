@@ -23,8 +23,11 @@ Distinguish between test methods within a long execution. Add personalized logic
 2.	[Download Reporting](Download)
 3.	[Integrate Reporting into your test](Test-Authoring)
 
-:information_source: It is recommended to get started using a dependency management system such as [Maven](https://maven.apache.org/what-is-maven.html). Click [here](https://community.perfectomobile.com/series/26788/posts/1010021) for a guide. <br/>
-:information_source: Click on the below image for a getting started video.
+:information_source: It is recommended to get started using a dependency management system such as [Maven](https://maven.apache.org/what-is-maven.html). Click [here](https://community.perfectomobile.com/series/26788/posts/1010021) for a guide.
+
+### How to use Perfecto Reporting – Video
+
+:information_source: Click on the below image for the video.
 
 <a href="https://www.youtube.com/watch?v=Ntu6w0RzYS0"><img src="https://github.com/PerfectoCode/Samples/wiki/img/ExampleReport2.png" 
 alt="Introduction to Perfecto Reporting"></a>
