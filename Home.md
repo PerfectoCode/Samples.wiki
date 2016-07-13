@@ -12,5 +12,4 @@ Get started with the PerfectoCode [Samples](https://github.com/PerfectoCode/Samp
 
 Visit the [Perfecto Community](https://community.perfectomobile.com/) for an interactive place where you can ask questions, get training materials and more.
 
-<a href="https://www.youtube.com/watch?v=_96udkpe_LI"><img src="https://i.ytimg.com/vi/_96udkpe_LI/hqdefault.jpg?custom=true&w=196&h=110&stc=true&jpg444=true&jpgq=90&sp=68&sigh=FJSLelolZ-4SGgXvUEqLc2Fm2Og" 
-alt="One Lab, One Script: Ensure Digital Quality Across Platforms"></a>
+<a href="https://www.youtube.com/watch?v=_96udkpe_LI"><img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/OneLabOneScript_PlayVideo.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms"></a>
