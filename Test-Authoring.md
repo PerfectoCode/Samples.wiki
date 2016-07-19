@@ -187,7 +187,7 @@ public void myTest() {
               reportiumClient.testStop(TestResultFactory.createSuccess());
        } catch (Throwable t) {
               //stopping the test - failure
-              reportiumClient.testStop(TestResultFactory.createFailure(t.getMessage("Test stop failure."), t));
+              reportiumClient.testStop(TestResultFactory.createFailure(t.getMessage(), t));
        }
 }
 
