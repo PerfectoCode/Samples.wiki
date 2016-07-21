@@ -1,0 +1,41 @@
+### Q- How do I get started?
+**A-** Complete the following:
+
+1.	[Download the Perfecto plugin](https://www.perfectomobile.com/download-integrations)
+2.	[Download Reporting SDK](https://github.com/PerfectoCode/Samples/wiki/Download)
+3.	[Integrate Reporting into your test](https://github.com/PerfectoCode/Samples/wiki/Test-Authoring)
+
+### Q- I cannot log into Perfecto Reporting
+**A-** Perfecto Reporting requires a Perfecto CQ Lab user. Use your Perfecto CQ Lab credentials to sign in.
+
+If you are logging in for the first time, a login to the Perfecto CQ Lab is required before logging into Reporting.
+Contact your lab admin for support.
+
+### Q- I forgot my password or I want to change my password
+**A-** Perfecto Reporting uses your Perfecto CQ Lab credentials. Restore or change your password from your Perfecto CQ Lab.
+
+### Q- How can I manage my users?
+**A-** User management is done from your Perfecto CQ Lab. Click here for a complete guide.
+
+### Q- How do I access my Perfecto Reporting grid URL?
+**A-** There are 3 alternative was to access your report library.
+
+1.	Open Reporting from the Reporting tab in your Perfecto CQ Lab.
+2.	Get the report link by calling the reporting client from within your test.
+
+    ```Java
+//Open default browser to Report Library
+String reportURL = reportiumClient.getReportUrl();
+System.out.println("Report URL - " + reportURL);
+if (Desktop.isDesktopSupported()) {
+Desktop.getDesktop().browse(new URI(reportURL));
+}
+    ```
+
+    Complete code sample is available [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/main-sample/test-after-reporting/src/main/java/com/perfectomobile/appTest/App.java).
+
+3.	Direct URL using your Perfecto CQ Lab TenantID
+
+    For example: `https://[yourCQLabTenantID].reporting-01.perfectomobile.com`
+
+    Contact your system administrator for your Perfecto CQ Lab TenantID.
