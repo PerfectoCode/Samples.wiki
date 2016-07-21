@@ -1,7 +1,7 @@
 ### Q- How do I get started?
 **A-** Complete the following:
 
-1.	[Download the Perfecto plugin](https://www.perfectomobile.com/download-integrations)
+1.	[Download the Perfecto plugin](https://www.perfectomobile.com/ni/resources/downloads/add-ins-plugins-and-extensions)
 2.	[Download Reporting SDK](https://github.com/PerfectoCode/Samples/wiki/Download)
 3.	[Integrate Reporting into your test](https://github.com/PerfectoCode/Samples/wiki/Test-Authoring)
 
