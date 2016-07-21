@@ -19,7 +19,7 @@ Distinguish between test methods within a long execution. Add personalized logic
 ## Get started
 ### Installation
 
-1.	[Download the Perfecto plugin](https://www.perfectomobile.com/download-integrations).
+1.	[Download the Perfecto plugin](https://www.perfectomobile.com/ni/resources/downloads/add-ins-plugins-and-extensions).
 2.	[Download Reporting SDK](Download)
 3.	[Integrate Reporting into your test](Test-Authoring)
 
