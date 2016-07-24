@@ -9,7 +9,7 @@
      * [Ivy](Download#ivy)
      * [Gradle](Download#gradle)
  * [Test Authoring](Test-Authoring)
- * [FAQ](https://github.com/PerfectoCode/Samples/wiki/Reporting-Q&A)
+ * [FAQ](https://github.com/PerfectoCode/Samples/wiki/Reporting-FAQ)
  * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
  * [Jenkins](Jenkins)
  * [TestNG](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample)
