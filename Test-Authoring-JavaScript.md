@@ -4,6 +4,8 @@ Complete the below to easily get started with Reporting.
 
 :information_source: Click [here](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample) for a complete sample.
 
+:information_source: The below snippets are a standalone script that does not use any execution testing framework.
+
 **Requires**
 
 Add the following require statement to the test script:
@@ -11,6 +13,10 @@ Add the following require statement to the test script:
 ```JavaScript
 const Reporting = require('perfecto-reporting');
 ```
+
+**Create the WebDriver**
+
+Click [here] (https://community.perfectomobile.com/series/27942) for a getting started with Protractor guide.
 
 **Creating the Reporting client**
 
