@@ -10,6 +10,8 @@
       * [Ivy](Download#ivy)
       * [Gradle](Download#gradle)
     * [Test Authoring](Test-Authoring-Java)
+      * [Quick Start](Test-Authoring-Java#Quick-Start)
+      * [Additional Sample](Test-Authoring-Java#Additional-Sample)
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
       * [TestNG](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample)
       * [JUnit](https://github.com/PerfectoCode/Samples/blob/master/Reporting/junit-sample)
