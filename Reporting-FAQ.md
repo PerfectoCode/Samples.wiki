@@ -18,7 +18,7 @@ Contact your lab admin for support.
 **A-** User management is done from your Perfecto CQ Lab. Click here for a complete guide.
 
 ### Q- How do I access my Perfecto Reporting grid URL?
-**A-** There are 3 alternative was to access your report library.
+**A-** There are 3 alternative ways to access your report library.
 
 1.	Open Reporting from the Reporting tab in your Perfecto CQ Lab.
 2.	Get the report link by calling the reporting client from within your test.
@@ -32,7 +32,7 @@ Desktop.getDesktop().browse(new URI(reportURL));
 }
     ```
 
-    Complete code sample is available [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/main-sample/test-after-reporting/src/main/java/com/perfectomobile/appTest/App.java).
+    Complete code sample is available [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/Java/main-sample/test-after-reporting/src/main/java/com/perfectomobile/appTest/App.java).
 
 3.	Direct URL using your Perfecto CQ Lab TenantID
 
