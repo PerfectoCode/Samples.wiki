@@ -16,7 +16,7 @@
       * [TestNG](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample)
       * [JUnit](https://github.com/PerfectoCode/Samples/blob/master/Reporting/junit-sample)
       * [Main](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Java/main-sample)
-      * [Third Party Annotations](https://github.com/PerfectoCode/Samples/wiki/Third-party-Annotations)
+    * [Third Party Annotations](https://github.com/PerfectoCode/Samples/wiki/Third-party-Annotations)
  * [JavaScript](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample)
     * [Download](Download-JavaScript-Client)
     * [Test Authoring](Test-Authoring-JavaScript)
