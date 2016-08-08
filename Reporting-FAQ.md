@@ -33,6 +33,7 @@ if (Desktop.isDesktopSupported()) {
 Desktop.getDesktop().browse(new URI(reportURL));
 }
     ```
+    :information_source: Complete code sample is available [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/Java/main-sample/test-after-reporting/src/main/java/com/perfectomobile/appTest/App.java).
 
     **JavaScript**
 
@@ -43,7 +44,7 @@ reportingClient.getReportUrl()
         });
     ```
 
-    Complete code sample is available [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/Java/main-sample/test-after-reporting/src/main/java/com/perfectomobile/appTest/App.java).
+    :information_source: Complete code samples are available [here](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample).
 
 3.	Direct URL using your Perfecto CQ Lab TenantID
 
