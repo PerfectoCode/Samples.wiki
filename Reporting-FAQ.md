@@ -23,6 +23,8 @@ Contact your lab admin for support.
 1.	Open Reporting from the Reporting tab in your Perfecto CQ Lab.
 2.	Get the report link by calling the reporting client from within your test.
 
+    **Java**
+
     ```Java
 //Open default browser to Report Library
 String reportURL = reportiumClient.getReportUrl();
@@ -30,6 +32,15 @@ System.out.println("Report URL - " + reportURL);
 if (Desktop.isDesktopSupported()) {
 Desktop.getDesktop().browse(new URI(reportURL));
 }
+    ```
+
+    **JavaScript**
+
+    ```JavaScript
+reportingClient.getReportUrl()
+        .then((url) => {
+          console.log(`Report url ${url}`);
+        });
     ```
 
     Complete code sample is available [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/Java/main-sample/test-after-reporting/src/main/java/com/perfectomobile/appTest/App.java).
