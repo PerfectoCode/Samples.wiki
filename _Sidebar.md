@@ -5,7 +5,7 @@
 * [Reporting](Reporting)
  * [Java](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Java)
     * [Download](Download-Java-Client)
-      * [Direct download](Download#direct-download)
+      * [Direct download](Download-Java-Client#direct-download)
       * [Maven](Download-Java-Client#maven)
       * [Ivy](Download-Java-Client#ivy)
       * [Gradle](Download-Java-Client#gradle)
