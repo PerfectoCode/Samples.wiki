@@ -16,7 +16,7 @@ const Reporting = require('perfecto-reporting');
 
 **Create the WebDriver**
 
-Click [here] (https://community.perfectomobile.com/series/27942) for a getting started with Protractor guide.
+:information_source: Click [here] (https://community.perfectomobile.com/series/27942) for a getting started with Protractor guide.
 
 **Creating the Reporting client**
 
