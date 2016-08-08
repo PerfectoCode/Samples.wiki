@@ -1,9 +1,9 @@
 ### Q- How do I get started?
 **A-** Complete the following:
 
-1.	[Download the Perfecto plugin](https://www.perfectomobile.com/ni/resources/downloads/add-ins-plugins-and-extensions)
-2.	[Download Reporting SDK](https://github.com/PerfectoCode/Samples/wiki/Download)
-3.	[Integrate Reporting into your test](https://github.com/PerfectoCode/Samples/wiki/Test-Authoring)
+1.	[Download the Perfecto plugin](https://www.perfectomobile.com/ni/resources/downloads/add-ins-plugins-and-extensions).
+2.	Download Reporting SDK, [Java client](Download-Java-Client) or [JavaScript client](Download-JavaScript-Client)
+3.	Integrate Reporting into your test, [for Java](Test-Authoring-Java) or for [JavaScript](Test-Authoring-JavaScript)
 
 ### Q- I cannot log into Perfecto Reporting
 **A-** Perfecto Reporting requires a Perfecto CQ Lab user. Use your Perfecto CQ Lab credentials to sign in.
