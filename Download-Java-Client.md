@@ -17,7 +17,7 @@ Click on the latest version and download the `reportium-java-annotations-<versio
 1. Download [Maven](https://maven.apache.org/what-is-maven.html).
 2.	Create a Maven project.
 3.	Update your pom.xml file.<br/>
-	Sample *pom.xml* file including reporting property and dependencies is available [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/pom.xml).
+	Sample *pom.xml* file including reporting property and dependencies is available [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/Java/testng-sample/pom.xml).
     Instructions on working with Maven are available [here](https://community.perfectomobile.com/posts/915224).<br/>
 
     Add the Perfecto repository & the reporting dependencies:
