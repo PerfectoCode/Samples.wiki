@@ -2,7 +2,7 @@
 
 Complete the below to easily get started with Reporting.
 
-:information_source: Click [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/testng-sample/testng-full/src/main/java/com/perfecto/reporting/sample/AbstractPerfectoSeleniumTestNG.java) for a complete sample.
+:information_source: Click [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/Java/testng-sample/testng-full/src/main/java/com/perfecto/reporting/sample/AbstractPerfectoSeleniumTestNG.java) for a complete sample.
 
 **Import**
 
@@ -77,7 +77,7 @@ private static ReportiumClient createReportiumClient (WebDriver driver) {
 
 The below snippets include an additional sample without using context methods.
 
-:information_source: Click [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/main-sample/test-after-reporting/src/main/java/com/perfectomobile/appTest/App.java) for a complete sample.
+:information_source: Click [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/Java/main-sample/test-after-reporting/src/main/java/com/perfectomobile/appTest/App.java) for a complete sample.
 
 **Creating the Reporting client**
 
@@ -112,7 +112,6 @@ RemoteWebDriver driver = new RemoteWebDriver(new URL("https://" + host + "/nexpe
 2.	Create the Reporting client, and add 
     Tags are used as a freestyle text that is used for filtering in the Reporting app.<br/>
     For example: `.withContextTags("Regression")`<br/>
-    Template available [here]().
 
     ```Java
 PerfectoExecutionContext perfectoExecutionContext = new PerfectoExecutionContext.PerfectoExecutionContextBuilder()
