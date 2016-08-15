@@ -15,7 +15,7 @@ Distinguish between test methods within a long execution. Add personalized logic
 
 
 
-## Get started
+## Getting started
 ### Installation
 
 1.	[Download the Perfecto plugin](https://www.perfectomobile.com/ni/resources/downloads/add-ins-plugins-and-extensions).
