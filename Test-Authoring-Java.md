@@ -82,7 +82,7 @@ The below snippets include an additional sample without using context methods.
 **Creating the Reporting client**
 
 1.	Create the RemoteWebDriver.<br/>
-    Java Template available [here](https://github.com/PerfectoCode/Templates/blob/master/Selenium/Java/src/RemoteWebDriverTest.java).
+    Java Template available [here](https://github.com/PerfectoCode/Templates/blob/master/Selenium/Java/SeleniumTemplate.java).
 
     ```Java
 String browserName = "mobileOS";
