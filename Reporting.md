@@ -8,7 +8,7 @@ Hone-in and quickly explore your test results all within customized views, that 
 
 Distinguish between test methods within a long execution. Add personalized logical steps and tags according to your team and organization.
 
-:information_source: Supported for Selenium and Appium
+:information_source: Supported for Selenium and Appium running in the Perfecto Lab
 
 - [Sample Projects](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
 - [Perfecto Community](https://community.perfectomobile.com)
