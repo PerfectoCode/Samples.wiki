@@ -24,11 +24,12 @@ import com.perfecto.reportium.test.result.TestResultFactory;
 Create an instance of the ReportiumClient used to log test start/step/end events:
 
 ```Java
+protected WebDriver driver;
 protected ReportiumClient reportiumClient;
 
 @BeforeClass(alwaysRun = true)
 public void baseBeforeClass() throws MalformedURLException {
-    // getDriver returns an instance of the WebDriver used in the test
+    driver = createDriver();
     reportiumClient = createReportiumClient(driver);
 }
 
@@ -63,6 +64,10 @@ public void afterTest(ITestResult testResult) {
         default:
             throw new ReportiumException("Unexpected status " + status);
     }
+}
+
+private static WebDriver createDriver() {
+        return new FirefoxDriver();
 }
 
 private static ReportiumClient createReportiumClient (WebDriver driver) {
