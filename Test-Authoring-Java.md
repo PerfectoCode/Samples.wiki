@@ -67,7 +67,7 @@ public void afterTest(ITestResult testResult) {
 }
 
 private static WebDriver createDriver() {
-        return new FirefoxDriver();
+    return new FirefoxDriver();
 }
 
 private static ReportiumClient createReportiumClient (WebDriver driver) {
