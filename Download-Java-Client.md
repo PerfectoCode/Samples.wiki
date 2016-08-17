@@ -21,6 +21,7 @@ Click on the latest version and download the `reportium-java-annotations-<versio
     Instructions on working with Maven are available [here](https://community.perfectomobile.com/posts/915224).<br/>
 
     Add the Perfecto repository & the reporting dependencies:
+    Note: the '<version>${reportium-sdk.version}</version>'is defined in the [properties](https://maven.apache.org/pom.html#Properties) section of the [pom file](http://maven.apache.org/guides/introduction/introduction-to-the-pom.html#Project_Interpolation).
 
 ```xml
 <repository>
