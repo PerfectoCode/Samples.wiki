@@ -2,7 +2,7 @@
 **A-** Complete the following:
 
 1.	[Download the Perfecto plugin](https://www.perfectomobile.com/ni/resources/downloads/add-ins-plugins-and-extensions).
-2.	Download Reporting SDK, [Java client](Download-Java-Client) or [JavaScript client](Download-JavaScript-Client)
+2.	Download Reporting SDK, [Java client](Download-Java-Client) or [JavaScript client](Download-JavaScript-Client) or [C# client](Download-C#-Client)
 3.	Integrate Reporting into your test, [for Java](Test-Authoring-Java) or for [JavaScript](Test-Authoring-JavaScript)
 
 ### Q- I cannot log into Perfecto Reporting
