@@ -8,7 +8,7 @@ Complete the below to easily get started with Reporting.
 
 Add the following import statements to the base test class:
 
-```CSharp
+```C#
 //Reportium required using statements 
 using Reportium.test;
 using Reportium.test.Result;
