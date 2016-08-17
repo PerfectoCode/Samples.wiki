@@ -46,14 +46,14 @@ reportingClient.getReportUrl()
 
     :information_source: Complete code samples are available [here](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample).
 
-    **JavaScript**
+    **C#**
     ```CSharp
 var url = reportiumClient.getReportUrl();
 driver.Close();
 Console.WriteLine(url);
     ```
 
-    :information_source: Complete code samples are available [here](
+    :information_source: Complete code samples are available [here](https://github.com/PerfectoCode/Samples/tree/master/Reporting/CSharp/UnitTesting)
 
 3.	Direct URL using your Perfecto CQ Lab TenantID
 
