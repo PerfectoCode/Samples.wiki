@@ -23,5 +23,11 @@
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
       * [Protractor + Jasmine](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample/jasmine)
       * [Protractor + Mocha](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample/mocha)
+ * C#
+    * [Download](Download-CSharp-Client)
+    * [Implementation](CSharp-Implementation)
+    * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting/CSharp)
+      * [UnitTesting](https://github.com/PerfectoCode/Samples/tree/master/Reporting/CSharp/UnitTesting)
+      * [NUnit](https://github.com/PerfectoCode/Samples/tree/master/Reporting/CSharp/NUnit)
  * [FAQ](https://github.com/PerfectoCode/Samples/wiki/Reporting-FAQ)
  * [Jenkins](Jenkins)
