@@ -18,7 +18,7 @@ Distinguish between test methods within a long execution. Add personalized logic
 ## Getting started
 ### Installation
 
-1.	[Download the Perfecto plugin](https://www.perfectomobile.com/ni/resources/downloads/add-ins-plugins-and-extensions). (Optional)
+1.	[Download the Perfecto plugin](https://www.perfectomobile.com/ni/resources/downloads/add-ins-plugins-and-extensions) (optional).
 2.	Download Reporting SDK, [Java client](Download-Java-Client) or [JavaScript client](Download-JavaScript-Client)
 3.	Integrate Reporting into your test, [for Java](Test-Authoring-Java) or for [JavaScript](Test-Authoring-JavaScript)
 
