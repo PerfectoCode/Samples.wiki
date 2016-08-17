@@ -9,7 +9,7 @@
       * [Maven](Download-Java-Client#maven)
       * [Ivy](Download-Java-Client#ivy)
       * [Gradle](Download-Java-Client#gradle)
-    * [Implementation](Test-Authoring-Java)
+    * [Implementation](Java-Implementation)
       * [Quick Start](Test-Authoring-Java#quick-start)
       * [Additional Sample](Test-Authoring-Java#additional-sample)
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
@@ -19,7 +19,7 @@
     * [Third Party Annotations](https://github.com/PerfectoCode/Samples/wiki/Third-party-Annotations)
  * JavaScript
     * [Download](Download-JavaScript-Client)
-    * [Implementation](Test-Authoring-JavaScript)
+    * [Implementation](JavaScript-Implementation)
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
       * [Protractor + Jasmine](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample/jasmine)
       * [Protractor + Mocha](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample/mocha)
