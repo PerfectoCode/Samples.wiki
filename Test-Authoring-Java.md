@@ -4,6 +4,8 @@ Complete the below to easily get started with Reporting.
 
 :information_source: Click [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/Java/testng-sample/testng-full/src/main/java/com/perfecto/reporting/sample/AbstractPerfectoSeleniumTestNG.java) for a complete sample.
 
+:information_source: Click [here](http://perfectomobiledev.github.io/reporting-sdk/) for the JavaDoc documentation.
+
 **Import**
 
 Add the following import statements to the base test class:
