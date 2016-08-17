@@ -49,7 +49,6 @@ reportingClient.getReportUrl()
     **C#**
     ```CSharp
 var url = reportiumClient.getReportUrl();
-driver.Close();
 Console.WriteLine(url);
     ```
 
