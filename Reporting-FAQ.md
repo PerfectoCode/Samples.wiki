@@ -46,6 +46,15 @@ reportingClient.getReportUrl()
 
     :information_source: Complete code samples are available [here](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample).
 
+    **JavaScript**
+    ```CSharp
+var url = reportiumClient.getReportUrl();
+driver.Close();
+Console.WriteLine(url);
+    ```
+
+    :information_source: Complete code samples are available [here](
+
 3.	Direct URL using your Perfecto CQ Lab TenantID
 
     For example: `https://[yourCQLabTenantID].reporting-01.perfectomobile.com`
