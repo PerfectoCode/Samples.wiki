@@ -24,6 +24,6 @@ Distinguish between test methods within a long execution. Add personalized logic
 
 :information_source: It is recommended to get started using a dependency management system such as [Maven](https://maven.apache.org/what-is-maven.html). Click [here](https://community.perfectomobile.com/series/26788/posts/1010021) for a guide.
 
-### How to use Perfecto Reporting – Video
+### Perfecto Reporting Library & Single Test Report – Video
 
 <a href="https://youtu.be/3T9Q28mpunE"><img src="https://github.com/PerfectoCode/Samples/wiki/img/ExampleReport_PlayVideo.png" alt="Introduction to Perfecto Reporting"></a>
