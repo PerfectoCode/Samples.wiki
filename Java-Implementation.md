@@ -1,5 +1,9 @@
 ## Quick Start
 
+### How to use Perfecto Reporting – Video
+
+<a href="https://youtu.be/QgRI628kMvE"><img src="https://github.com/PerfectoCode/Samples/wiki/img/ExampleReport_PlayVideo.png" alt="Introduction to Perfecto Reporting"></a>
+
 Complete the below to easily get started with Reporting.
 
 :information_source: Click [here](https://github.com/PerfectoCode/Samples/blob/master/Reporting/Java/testng-sample/testng-full/src/main/java/com/perfecto/reporting/sample/AbstractPerfectoSeleniumTestNG.java) for a complete sample.
