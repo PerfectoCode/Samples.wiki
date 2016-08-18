@@ -26,6 +26,4 @@ Distinguish between test methods within a long execution. Add personalized logic
 
 ### How to use Perfecto Reporting – Video
 
-:information_source: Click on the below for a getting started video.
-
 <a href="https://youtu.be/QgRI628kMvE"><img src="https://github.com/PerfectoCode/Samples/wiki/img/ExampleReport_PlayVideo.png" alt="Introduction to Perfecto Reporting"></a>
