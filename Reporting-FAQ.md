@@ -21,6 +21,8 @@ Contact your lab admin for support.
 **A-** There are 3 alternative ways to access your report library.
 
 1.	Open Reporting from the Reporting tab in your Perfecto CQ Lab.
+
+    Users viewing the reports in the Reporting tab of the Perfecto interface can view the reports only within their own Lab. All execution reports in the lab are available.
 2.	Get the report link by calling the reporting client from within your test.
 
     **Java**
