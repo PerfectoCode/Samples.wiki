@@ -31,4 +31,3 @@
       * [NUnit](https://github.com/PerfectoCode/Samples/tree/master/Reporting/CSharp/NUnit)
  * [FAQ](https://github.com/PerfectoCode/Samples/wiki/Reporting-FAQ)
  * [Jenkins](Jenkins)
-* [Remote Access](Remote Access)
