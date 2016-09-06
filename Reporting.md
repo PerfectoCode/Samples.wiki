@@ -19,8 +19,8 @@ Distinguish between test methods within a long execution. Add personalized logic
 ### Installation
 
 1.	[Download the Perfecto plugin](https://www.perfectomobile.com/ni/resources/downloads/add-ins-plugins-and-extensions) (optional).
-2.	Download Reporting SDK, [Java](Download-Java-Client), [JavaScript](Download-JavaScript-Client) or [C#](https://github.com/PerfectoCode/Samples/wiki/Download-C%23-Client) clients
-3.	Integrate Reporting into your test, for [Java](Java-Implementation), for [JavaScript](JavaScript-Implementation) or for [C#](https://github.com/PerfectoCode/Samples/wiki/C%23-Implementation)
+2.	Download Reporting SDK, [Java](Download-Java-Client), [JavaScript](Download-JavaScript-Client), [C#](https://github.com/PerfectoCode/Samples/wiki/Download-C%23-Client) clients or [Ruby](https://github.com/PerfectoCode/Samples/wiki/Download-Ruby-Client)
+3.	Integrate Reporting into your test, for [Java](Java-Implementation), for [JavaScript](JavaScript-Implementation), for [C#](https://github.com/PerfectoCode/Samples/wiki/C%23-Implementation) or for [Ruby](https://github.com/PerfectoCode/Samples/wiki/Ruby-Implementation).
 
 :information_source: It is recommended to get started using a dependency management system such as [Maven](https://maven.apache.org/what-is-maven.html). Click [here](https://community.perfectomobile.com/series/26788/posts/1010021) for a guide.
 
