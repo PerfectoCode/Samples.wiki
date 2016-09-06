@@ -30,7 +30,7 @@
       * [UnitTesting](https://github.com/PerfectoCode/Samples/tree/master/Reporting/CSharp/UnitTesting)
       * [NUnit](https://github.com/PerfectoCode/Samples/tree/master/Reporting/CSharp/NUnit)
  * Ruby
-    * [Download](Download-JavaScript-Client)
+    * [Download](Download-Ruby-Client) 
     * [Implementation](JavaScript-Implementation)
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
  * [FAQ](https://github.com/PerfectoCode/Samples/wiki/Reporting-FAQ)
