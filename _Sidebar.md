@@ -33,5 +33,5 @@
     * [Download](Download-JavaScript-Client)
     * [Implementation](JavaScript-Implementation)
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
-* [FAQ](https://github.com/PerfectoCode/Samples/wiki/Reporting-FAQ)
-* [Jenkins](Jenkins)
+ * [FAQ](https://github.com/PerfectoCode/Samples/wiki/Reporting-FAQ)
+ * [Jenkins](Jenkins)
