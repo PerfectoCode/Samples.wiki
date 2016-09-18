@@ -42,7 +42,7 @@ Click on the latest version and download the `reportium-allure-integration-<vers
 <!-- Reportium SDK addition for Allure users -->
 <dependency>
     <groupId>com.perfecto.reporting-sdk</groupId>
-    <artifactId>reportium-java-annotations</artifactId>
+    <artifactId>reportium-allure-integration</artifactId>
     <version>${reportium-sdk.version}</version>
 </dependency>
 ```
@@ -67,7 +67,7 @@ Add Perfecto jars to `ivy.xml`:
 <!-- Reportium SDK -->
 <dependency org="com.perfecto.reporting-sdk" name="reportium-java" rev="${reportium-sdk.version}"/>
 <!-- Reportium SDK addition for Allure users  -->
-<dependency org="com.perfecto.reporting-sdk" name="reportium-java-annotations" rev="${reportium-sdk.version}"/>
+<dependency org="com.perfecto.reporting-sdk" name="reportium-allure-integration" rev="${reportium-sdk.version}"/>
 ```
 
 ## Gradle
@@ -86,7 +86,7 @@ dependencies {
    // Reportium SDK
     compile 'com.perfecto.reporting-sdk:reportium-java:${reportium-sdk.version}'
     // Reportium SDK addition for Allure users
-    compile 'com.perfecto.reporting-sdk:reportium-java-annotations:${reportium-sdk.version}'
+    compile 'com.perfecto.reporting-sdk:reportium-allure-integration:${reportium-sdk.version}'
 }
 
 ```
