@@ -4,12 +4,14 @@ You can add a dynamically generated link to the report for a given Jenkins job b
 
 The script should include the following code:
 
+:information_source: For CQ Labs hosted in the US use region code 01, for labs in Europe use region code 11.
+
 ```Java
 jobName = manager.build.getProject().getName()
 buildNumber = manager.build.getNumber()
 
 summary = manager.createSummary("graph.gif")
-summary.appendText("<a href=\"https://reporting.perfectomobile.com/?TENANTID=10000001&jobName=${jobName}&jobNumber=${buildNumber}\">Perfecto Test Report</a>", false)
+summary.appendText("<a href=\"https://<yourCQLab>.reporting-<region-code>.perfectomobile.com/?jobName=${jobName}&jobNumber=${buildNumber}\">Perfecto Test Report</a>", false)
 
 ```
 
