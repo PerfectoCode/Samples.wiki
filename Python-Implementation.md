@@ -30,7 +30,7 @@ def create_reporting_client(self):
 **Starting a new test**
 
 ```Python
-@reportiumClient.testStart('Test Name', TestContext.new('Tag1', 'Tag2', 'Tag3'))
+self.reporting_client.test_start('Test name', TestContext('Tag1','Tag2','Tag3'))
 ```
 
 **Adding test steps**
@@ -39,7 +39,7 @@ Separate your test into actions using _test steps_.
 
 ```Python
 …//selenium code
-self.reporting_client.test_start('Test name', TestContext('Tag1','Tag2','Tag3'))
+self.reporting_client.test_step('Step Description')
 …//selenium code
 ```
 
