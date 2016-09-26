@@ -23,6 +23,7 @@
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
       * [Protractor + Jasmine](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample/jasmine)
       * [Protractor + Mocha](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample/mocha)
+      * [Protractor + Cucumber](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample/cucumber)
  * C#
     * [Download](Download-C%23-Client)
     * [Implementation](C%23-Implementation)
