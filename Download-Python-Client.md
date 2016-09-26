@@ -1,5 +1,5 @@
 
-:information_source: Once completed, continue to [Implementation](https://github.com/PerfectoCode/Samples/wiki/JavaScript-Implementation) to integrate Reporting into your test.
+:information_source: Once completed, continue to [Implementation](https://github.com/PerfectoCode/Samples/wiki/Python-Implementation) to integrate Reporting into your test.
 
 ## Direct Download
 
