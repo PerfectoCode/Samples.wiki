@@ -2,7 +2,7 @@
 
 Complete the below to easily get started with Reporting.
 
-:information_source: Click [here](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Ruby/test-unit) for a complete sample.
+:information_source: Click [here](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Python/unittest) for a complete sample.
 
 :information_source: The below snippets are a standalone script that does not use any execution testing framework.
 
