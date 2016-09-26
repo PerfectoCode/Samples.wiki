@@ -2,8 +2,8 @@
 **A-** Complete the following:
 
 1.	[Download the Perfecto plugin](https://www.perfectomobile.com/ni/resources/downloads/add-ins-plugins-and-extensions) (optional).
-2.	Download Reporting SDK, [Java](Download-Java-Client), [JavaScript](Download-JavaScript-Client) or [C#](https://github.com/PerfectoCode/Samples/wiki/Download-C%23-Client) clients
-3.	Integrate Reporting into your test, for [Java](Java-Implementation), for [JavaScript](JavaScript-Implementation) or for [C#](https://github.com/PerfectoCode/Samples/wiki/C%23-Implementation)
+2.	Download Reporting SDK, [Java](Download-Java-Client), [JavaScript](Download-JavaScript-Client),  [C#](https://github.com/PerfectoCode/Samples/wiki/Download-C%23-Client), [Ruby] (https://github.com/PerfectoCode/Samples/wiki/Download-Ruby-Client), or [Python] (https://github.com/PerfectoCode/Samples/wiki/Download-Python-Client) clients
+3.	Integrate Reporting into your test, for [Java](Java-Implementation), [JavaScript](JavaScript-Implementation), [C#](C%23-Implementation), [Ruby](Ruby-Implementation), or [Python](Python-Implementation)
 
 ### Q- I cannot log into Perfecto Reporting
 **A-** Perfecto Reporting requires a Perfecto CQ Lab user. Use your Perfecto CQ Lab credentials to sign in.

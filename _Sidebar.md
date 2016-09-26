@@ -10,7 +10,7 @@
       * [Ivy](Download-Java-Client#ivy)
       * [Gradle](Download-Java-Client#gradle)
     * [Implementation](Java-Implementation)
-      * [Quick Start](Test-Authoring-Java#quick-start)
+      * [Quick Start](Java-Implementation#quick-start)
       * [Additional Sample](Test-Authoring-Java#additional-sample)
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
       * [TestNG](https://github.com/PerfectoCode/Samples/blob/master/Reporting/Java/testng-sample)
@@ -23,6 +23,7 @@
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
       * [Protractor + Jasmine](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample/jasmine)
       * [Protractor + Mocha](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample/mocha)
+      * [Protractor + Cucumber](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample/cucumber)
  * C#
     * [Download](Download-C%23-Client)
     * [Implementation](C%23-Implementation)
@@ -35,5 +36,10 @@
     * [Implementation](Ruby-Implementation)
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
       * [Test-Unit](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Ruby/test-unit)
+ * Python
+    * [Download](Download-Python-Client) 
+    * [Implementation](Python-Implementation)
+    * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Python)
+      * [unittest](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Python/unittest)
  * [FAQ](https://github.com/PerfectoCode/Samples/wiki/Reporting-FAQ)
  * [Jenkins](Jenkins)
