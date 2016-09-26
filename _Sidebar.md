@@ -35,5 +35,9 @@
     * [Implementation](Ruby-Implementation)
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
       * [Test-Unit](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Ruby/test-unit)
+ * Python
+    * [Download](Download-Python-Client) 
+    * [Implementation](Python-Implementation)
+    * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
  * [FAQ](https://github.com/PerfectoCode/Samples/wiki/Reporting-FAQ)
  * [Jenkins](Jenkins)
