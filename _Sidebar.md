@@ -39,6 +39,7 @@
  * Python
     * [Download](Download-Python-Client) 
     * [Implementation](Python-Implementation)
-    * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
+    * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Python)
+      * [unittest](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Python/unittest)
  * [FAQ](https://github.com/PerfectoCode/Samples/wiki/Reporting-FAQ)
  * [Jenkins](Jenkins)
