@@ -3,4 +3,4 @@
 
 ## Direct Download
 
-:arrow_down: For the pip installation use: `pip install perfecto-reporting`
+:arrow_down: For the pip installation use: `pip install perfecto`
