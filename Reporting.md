@@ -16,7 +16,6 @@ Distinguish between test methods within a long execution. Add personalized logic
 
 
 ## Getting started
-### Installation
 
 1.	[Download the Perfecto plugin](https://www.perfectomobile.com/ni/resources/downloads/add-ins-plugins-and-extensions) (optional).
 2.	Download Reporting SDK, [Java](Download-Java-Client), [JavaScript](Download-JavaScript-Client),  [C#](https://github.com/PerfectoCode/Samples/wiki/Download-C%23-Client), [Ruby] (https://github.com/PerfectoCode/Samples/wiki/Download-Ruby-Client), or [Python] (https://github.com/PerfectoCode/Samples/wiki/Download-Python-Client) clients
