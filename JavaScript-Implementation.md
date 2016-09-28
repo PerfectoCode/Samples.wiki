@@ -27,8 +27,8 @@ function setupReportingClient(webdriver) {
   // Setup Perfecto reporting client
   const perfectoExecutionContext = new Reporting.Perfecto.PerfectoExecutionContext({
     webdriver,
-    job: new Job("JobName" , 123)
-    project: new Project("ProjectName" ,"123")
+    job: new Reporting.Model.Job("Job name" , 1234), // optional
+    project: new Reporting.Model.Project("Project name" , "v0.1"), // optional
     tags: ['optional tag 1', 'optional tag 2'] // optional
   });
   return Reporting.Perfecto.PerfectoReportingClient(perfectoExecutionContext);
