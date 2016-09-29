@@ -11,7 +11,7 @@
       * [Gradle](Download-Java-Client#gradle)
     * [Implementation](Java-Implementation)
       * [Quick Start](Java-Implementation#quick-start)
-      * [Additional Sample](Test-Authoring-Java#additional-sample)
+      * [Additional Sample](Java-Implementation#additional-sample)
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
       * [TestNG](https://github.com/PerfectoCode/Samples/blob/master/Reporting/Java/testng-sample)
       * [JUnit](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Java/junit-sample)
