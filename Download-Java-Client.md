@@ -2,7 +2,7 @@ Select one of the following available Reporting download paths described below.
 
 :information_source: Once completed, continue to [Implementation](https://github.com/PerfectoCode/Samples/wiki/Java-Implementation) to integrate Reporting into your test.
 
-:information_source: Latest Reporting version: 1.0.0
+:information_source: **Latest Reporting version: 1.0.0**
 
 ## Direct Download
 
