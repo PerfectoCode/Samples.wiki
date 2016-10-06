@@ -14,6 +14,7 @@
       * [Additional Sample](Java-Implementation#additional-sample)
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
       * [TestNG](https://github.com/PerfectoCode/Samples/blob/master/Reporting/Java/testng-sample)
+      * [JBehave](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Java/jbehave-sample)
       * [JUnit](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Java/junit-sample)
       * [Main](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Java/main-sample)
     * [Third Party Annotations](https://github.com/PerfectoCode/Samples/wiki/Third-party-Annotations)
