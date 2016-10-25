@@ -11,7 +11,7 @@ jobName = manager.build.getProject().getName()
 buildNumber = manager.build.getNumber()
 
 summary = manager.createSummary("graph.gif")
-summary.appendText("<a href=\"https://<yourCQLab>.reporting-<region-code>.perfectomobile.com/?jobName=${jobName}&jobNumber=${buildNumber}\">Perfecto Test Report</a>", false)
+summary.appendText("<a href=\"https://<yourCQLab>.reporting-<region-code>.perfectomobile.com/?jobName[0]=${jobName}&jobNumber[0]=${buildNumber}\">Perfecto Test Report</a>", false)
 
 ```
 
