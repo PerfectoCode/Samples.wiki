@@ -58,7 +58,7 @@ Console.WriteLine(url);
 
 3.	Direct URL using your Perfecto CQ Lab TenantID
 
-    :information_source: For CQ Labs hosted in the US use region code 01, for labs in Europe use region code 11.
+    :information_source: For CQ Labs hosted in the US use region code 01, for labs in Europe use region code 12.
 
     For example: `https://[yourCQLabTenantID].reporting-01.perfectomobile.com`
 
