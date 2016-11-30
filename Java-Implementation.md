@@ -140,7 +140,7 @@ ReportiumClient reportiumClient = new ReportiumClientFactory().createPerfectoRep
 ```Java
 @Test
 public void myTest() {
-reportiumClient.testStart("myTest", new TestContext());
+reportiumClient.testStart("myTest", new TestContext("Sanity"));
 …
 }
 
@@ -153,7 +153,7 @@ Separate your test into actions using *test steps*.
 ```Java
 @Test
 public void myTest() {
-reportiumClient.testStart("myTest", new TestContext());
+reportiumClient.testStart("myTest", new TestContext("Sanity"));
 
 //test step – login to app
 reportiumClient.testStep("Login to application");
@@ -178,7 +178,7 @@ reportiumClient.testStep("Transfer funds");
 ```Java
 @Test
 public void myTest() {
-       reportiumClient.testStart("myTest", new TestContext());
+       reportiumClient.testStart("myTest", new TestContext("Sanity"));
 
        try {
               reportiumClient.testStep("Login to application");
