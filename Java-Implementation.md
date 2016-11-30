@@ -127,6 +127,7 @@ RemoteWebDriver driver = new RemoteWebDriver(new URL("https://" + host + "/nexpe
     ```Java
 PerfectoExecutionContext perfectoExecutionContext = new PerfectoExecutionContext.PerfectoExecutionContextBuilder()
         .withProject(new Project("Sample Reportium project", "1.0"))
+        .withJob(new Job("IOS tests", 45))
         .withContextTags("Regression")
         .withWebDriver(driver)
         .build();
