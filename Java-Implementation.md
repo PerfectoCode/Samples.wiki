@@ -49,7 +49,7 @@ public void baseAfterClass() {
 public void beforeTest(Method method) {
     // Automatically report the test name to Perfecto reporting using the test class and method name
     String testName = method.getDeclaringClass().getSimpleName() + "::" + method.getName();
-    reportiumClient.testStart(testName, new TestContext());
+    reportiumClient.testStart(testName, new TestContext("Sanity"));
 }
 
 @AfterMethod(alwaysRun = true)
