@@ -27,7 +27,7 @@
       * [Protractor + Cucumber](https://github.com/PerfectoCode/Samples/tree/master/Reporting/JavaScript/protractor-sample/cucumber)
  * UFT 
     * [Samples](https://community.perfectomobile.com/posts/1281105)
-* C#
+ * C#
     * [Download](Download-C%23-Client)
     * [Implementation](C%23-Implementation)
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting/CSharp)
