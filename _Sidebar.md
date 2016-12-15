@@ -4,7 +4,6 @@
  * [Community](https://community.perfectomobile.com/)
 * [Reporting](Reporting)
  * Reporting export
-     * [Public APIs](Public-APIs)
      * [Export PDF](Export-PDF)
  * Java
     * [Download](Download-Java-Client)
