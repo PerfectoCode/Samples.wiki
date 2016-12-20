@@ -217,10 +217,12 @@ if (Desktop.isDesktopSupported()) {
 }
 ```
 
+This URL can be used, from a browser, to connect to the online **Summary Report** for the test suite. The summary report includes identification of the component Single Test Reports (STR) that correspond to, for example, the test _steps_ or TestNG _@Test_ methods. Individual STR can be [exported as PDF](https://github.com/PerfectoCode/Samples/wiki/PDF-Export) reports.
+
 * Retrieving the link from the driver capability:
 
 ```Java
 String reportURL = (String)(driver.getCapabilities().getCapability("reportPdfUrl"));
 ```
 
-The URL can be used, from a browser, to connect to the online **Summary Report** for the test suite. The summary report includes identification of the component Single Test Reports (STR) that correspond to, for example, the test _steps_ or TestNG _@Test_ methods. Individual STR can be exported as PDF reports.
+This URL can be used, from a browser, download the PDF format of the summary report. This PDF report includes a link, labeled: **_Click here to view online report_**, that brings you to the online **Summary Report**, as above.
