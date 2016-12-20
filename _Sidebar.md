@@ -12,6 +12,7 @@
     * [Implementation](Java-Implementation)
       * [Quick Start](Java-Implementation#quick-start)
       * [Additional Sample](Java-Implementation#additional-sample)
+      * [Getting the Report](Java-Implementation#getting-the-report)
     * [Samples](https://github.com/PerfectoCode/Samples/tree/master/Reporting)
       * [TestNG](https://github.com/PerfectoCode/Samples/blob/master/Reporting/Java/testng-sample)
       * [JBehave](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Java/jbehave-sample)
