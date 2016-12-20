@@ -1,6 +1,6 @@
 Download the Reporting C# client, available as a NuGet package from [here](https://www.nuget.org/packages/Perfecto-Reporting/).
 
-:information_source: Once completed, continue to [Implementation](https://github.com/PerfectoCode/Samples/wiki/CSharp-Implementation) to integrate Reporting into your test.
+:information_source: Once completed, continue to [Implementation](https://github.com/PerfectoCode/Samples/wiki/C%23-Implementation) to integrate Reporting into your test.
 
 ## Package manager console download
 
