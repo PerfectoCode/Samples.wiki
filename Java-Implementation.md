@@ -204,9 +204,10 @@ public void myTest() {
 
 ```
 
-**Getting the report**
+## Getting the report
 
-Get the report link by calling the reporting client.
+Get a link to the online summary report by either:
+* Retrieving from the Reportium Client:
 
 ```Java
 String reportURL = reportiumClient.getReportUrl();
@@ -215,3 +216,11 @@ if (Desktop.isDesktopSupported()) {
 	Desktop.getDesktop().browse(new URI(reportURL));
 }
 ```
+
+* Retrieving the link from the driver capability:
+
+```Java
+String reportURL = (String)(driver.getCapabilities().getCapability("reportPdfUrl"));
+```
+
+The URL can be used, from a browser, to connect to the online **Summary Report** for the test suite. The summary report includes identification of the component Single Test Reports (STR) that correspond to, for example, the test _steps_ or TestNG _@Test_ methods. Individual STR can be exported as PDF reports.
