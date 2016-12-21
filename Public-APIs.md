@@ -13,6 +13,7 @@ Enter your password in the popup window
 
 ####Step 3:
 Get your access token:
+
 <img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenStep3.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
 
 
@@ -27,6 +28,7 @@ Method | API | With body parameters
 POST | https://<**CQL_Name**>.perfectomobile.com/services/v2.0/auth/access-token |offline_token= <**OFFLINE_TOKEN**>
 
 <img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenStep4.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
+
 
 Will result in the following json:
 
