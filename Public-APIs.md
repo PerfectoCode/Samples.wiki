@@ -27,6 +27,8 @@ Method | API | With body parameters
 ----|----------|---------------
 POST | https://<**CQL_Name**>.perfectomobile.com/services/v2.0/auth/access-token |offline_token= <**OFFLINE_TOKEN**>
 
+For example:
+
 <img border="10" src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenStep4.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
 
 
