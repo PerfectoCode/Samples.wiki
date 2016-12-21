@@ -1,11 +1,16 @@
 This section describes how to fetch json data representing the test execution, links to videos of that test execution, commands, links to additional artifacts such as device logs, pcap files and vitals.
 
-## Getting authorization token:
+# Getting authorization token:
 1.	Get your personal offline token from the perfecto lab
 
-###Step 1:
+####Step 1:
 Click *More -> Create security token* in the right top cornar
 <img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenStep1.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
+
+####Step 2:
+Enter your password in the popup window
+<img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenStep2.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
+
 2.	Use your personal offline token to retrieve an access token.
     Access token has limited lifespan and expires after 12 hours.
     Use the following http call to the perfecto auth server:
@@ -38,7 +43,7 @@ Will result in the following json:
 access_token is the token you need.
 
 
-## APIs:
+# APIs:
 
 ##### all test executions in your lab
 
