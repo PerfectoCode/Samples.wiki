@@ -7,6 +7,7 @@ Select one of the following available Reporting download paths described below.
 :arrow_down: Direct download is available [here](https://repository-perfectomobile.forge.cloudbees.com/public/com/perfecto/reporting-sdk/reportium-java/).
 
 Click on the latest version and download the `reportium-java-<version>.jar` file and add to your classpath.
+
 Selenium 3 is supported since version 1.1.5
 
 :information_source: If you are using **Allure** annotations download an additional artifact from [here](https://repository-perfectomobile.forge.cloudbees.com/public/com/perfecto/reporting-sdk/reportium-allure-integration/).
