@@ -3,6 +3,8 @@ This section describes how to fetch json data representing the test execution, l
 ## Getting authorization token:
 1.	Get your personal offline token from the perfecto lab
 
+###Step 1:
+Click the More -> Create security token in the right top cornar
 <img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenStep1.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
 2.	Use your personal offline token to retrieve an access token.
     Access token has limited lifespan and expires after 12 hours.
