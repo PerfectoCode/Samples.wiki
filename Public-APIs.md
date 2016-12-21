@@ -38,6 +38,6 @@ access_token is the token you need.
 
 Method | API | Usege | Sample
 ----|----------|--------------- | -------
-GET | https://<reporting-server>/export/api/v1/test-executions/< TEST_ID > |  single test execution with RTE-ID
-GET | https://<reporting-server>/export/api/v1/test-executions/< TEST_ID >/commands | command groups of test execution with RTE-ID
-GET | https://<reporting-server>/export/api/v1/test-executions?externalId[0]=< LAB_ID > | all test executions in your lab
+GET | https://<reporting-server>/export/api/v1/test-executions/<**TEST_ID**> |  single test execution with RTE-ID
+GET | https://<reporting-server>/export/api/v1/test-executions/<**TEST_ID**>/commands | command groups of test execution with RTE-ID
+GET | https://<reporting-server>/export/api/v1/test-executions?externalId[0]=<**LAB_ID**> | all test executions in your lab
