@@ -1,4 +1,4 @@
-This section describes how to fetch json data representing the test execution, links to videos of that test execution, commands, links to additional artifacts such as device logs, pcap files and vitals.
+****This section describes how to fetch json data representing the test execution, links to videos of that test execution, commands, links to additional artifacts such as device logs, pcap files and vitals.
 
 ## Getting authorization token:
 1.	Get your personal offline token from the perfecto lab
@@ -10,7 +10,7 @@ This section describes how to fetch json data representing the test execution, l
 
 Method | API | With body parameters
 ----|----------|---------------
-POST | https://**<CQL_Name>**.perfectomobile.com/services/v2.0/auth/access-token |offline_token: <OFFLINE_TOKEN>
+POST | https://<**CQL_Name**>.perfectomobile.com/services/v2.0/auth/access-token |offline_token: <OFFLINE_TOKEN>
 
 Will result in the following json:
 
