@@ -11,6 +11,11 @@ Click *More -> Create security token* in the right top cornar
 Enter your password in the popup window
 <img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenstep2.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
 
+####Step 3:
+Get your access token:
+<img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenStep3.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
+
+
 2.	Use your personal offline token to retrieve an access token.
     Access token has limited lifespan and expires after 12 hours.
     Use the following http call to the perfecto auth server:
@@ -20,6 +25,8 @@ Enter your password in the popup window
 Method | API | With body parameters
 ----|----------|---------------
 POST | https://<**CQL_Name**>.perfectomobile.com/services/v2.0/auth/access-token |offline_token= <**OFFLINE_TOKEN**>
+
+<img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenStep4.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
 
 Will result in the following json:
 
