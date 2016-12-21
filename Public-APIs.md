@@ -10,7 +10,7 @@ This section describes how to fetch json data representing the test execution, l
 
 Method | API | With body parameters
 ----|----------|---------------
-POST | https://< CQL_Name >.perfectomobile.com/services/v2.0/auth/access-token |offline_token: <OFFLINE_TOKEN>
+POST | https:// <CQL_Name >.perfectomobile.com/services/v2.0/auth/access-token |offline_token: <OFFLINE_TOKEN>
 
 Will result in the following json:
 
