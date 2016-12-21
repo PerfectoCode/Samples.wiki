@@ -9,7 +9,7 @@ Click *More -> Create security token* in the right top cornar
 
 ####Step 2:
 Enter your password in the popup window
-<img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenStep2.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
+<img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenstep2.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
 
 2.	Use your personal offline token to retrieve an access token.
     Access token has limited lifespan and expires after 12 hours.
