@@ -18,7 +18,7 @@ Will result in the following json:
 ```groovy
 {
    "data": {
-    "access_token": "eyJhbGciOiJSUzI1N..."
+    **"access_token"**: "eyJhbGciOiJSUzI1N..."
   },
   "meta": {
     "creationTime": {
