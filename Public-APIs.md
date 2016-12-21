@@ -18,7 +18,7 @@ Will result in the following json:
 ```groovy
 {
    "data": {
-    **"access_token"**: "eyJhbGciOiJSUzI1N..."
+    "access_token": "eyJhbGciOiJSUzI1N..."
   },
   "meta": {
     "creationTime": {
@@ -36,7 +36,7 @@ access_token is the token you need.
 
 ## APIs:
 
-Method | API | Usege | Sample
+Method | API | Usage | Sample
 ----|----------|--------------- | -------
 GET | https://<**reporting-server**>/export/api/v1/test-executions/<**TEST_ID**> |  single test execution with RTE-ID
 GET | https://<**reporting-server**>/export/api/v1/test-executions/<**TEST_ID**>/commands | command groups of test execution with RTE-ID
