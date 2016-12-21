@@ -10,7 +10,7 @@ This section describes how to fetch json data representing the test execution, l
 
 Method | API | With body parameters
 ----|----------|---------------
-POST | https://<CQL_Name>.perfectomobile.com/services/v2.0/auth/access-token |offline_token: <OFFLINE_TOKEN>
+POST | https://< CQL_Name >.perfectomobile.com/services/v2.0/auth/access-token |offline_token: <OFFLINE_TOKEN>
 
 Will result in the following json:
 
@@ -40,4 +40,4 @@ Method | API | Usege | Sample
 ----|----------|--------------- | -------
 GET | https://<reporting-server>/export/api/v1/test-executions/< TEST_ID > |  single test execution with RTE-ID
 GET | https://<reporting-server>/export/api/v1/test-executions/< TEST_ID >/commands | command groups of test execution with RTE-ID
-GET | https://<reporting-server>/export/api/v1/test-executions?externalId[0]=<LAB_ID> | all test executions in your lab
+GET | https://<reporting-server>/export/api/v1/test-executions?externalId[0]=< LAB_ID > | all test executions in your lab
