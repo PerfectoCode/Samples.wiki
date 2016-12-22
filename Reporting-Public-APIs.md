@@ -9,18 +9,6 @@ Export your entire test execution content in JSON format. The export structure r
 ####3.	Use the desired API to export data:
 * [Execution/driver Report (includes multiple tests/methods)](https://github.com/PerfectoCode/Samples/wiki/Execution-driver-Report)
 * [Single test report (without commands)](https://github.com/PerfectoCode/Samples/wiki/Single-Test-Report)
+* [Commands of a single test report](https://github.com/PerfectoCode/Samples/wiki/Single-Test-Commands)
         
-
-# APIs:
-
-
-
-
-#####  command groups of test execution with RTE-ID
-
-
-Method | API | Sample
-----|----------|--------------- 
-GET | https://<**reporting-server**>/export/api/v1/test-executions/<**TEST_ID**>/commands
-
 
