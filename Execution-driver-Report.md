@@ -37,7 +37,31 @@ Example ():
                 "email": "",
                 "description": ""
             }
-        }
+        },
+             "persona": {
+                "name": "Sara",
+                "description": "an amazing person",
+                "settings": [
+                 {
+                    "name": "VNetwork",
+                    "script": "2G Strong",
+                    "custom": {
+                         "persona": "Giltal",
+                         "value": "3G LTE Poor"
+                     },
+                     "standard": {
+                     "persona": "Georgia",
+                     "value": "4G LTE Poor"
+                  }
+             },
+          {
+            "name": "Location",
+            "script": "Jerusalem",
+            "standard": {
+              "persona": "Georgia",
+              "value": "New York, NY"
+            }
+          }
     ],
     "job" : {
         "name" : "MyJobName-2",
