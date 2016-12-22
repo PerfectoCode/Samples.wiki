@@ -7,6 +7,11 @@ Method | API | Sample
 GET | https://<**reporting-server**>/export/api/v1/test-executions/<**TEST_ID**>/commands
 
 
+
+Add to header the  following parameters:
+<img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/PostRequestAPI.png" >
+
+
 Example:
 
 ```
