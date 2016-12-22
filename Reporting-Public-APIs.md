@@ -1,4 +1,4 @@
-This section describes how to fetch json data representing the test execution, links to videos of that test execution, commands, links to additional artifacts such as device logs, pcap files and vitals.
+Export your entire test execution content in JSON format. The export structure represents the test commands by execution order and includes links to all artifacts (can be downloaded via the links to them): video, screenshots, device logs, PCAP files, vitals and PDF reports (Summary PDF, Single Test Report PDF).
 
 # Getting authorization token:
 ##1.	Get your personal offline token from the perfecto lab
