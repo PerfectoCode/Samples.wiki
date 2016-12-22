@@ -1,5 +1,5 @@
 
-All test executions in your lab
+Get test executions in your lab
 
 Method | API | Optional URL Parameters
 ----|----------|--------------- 
