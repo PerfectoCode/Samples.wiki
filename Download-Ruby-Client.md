@@ -6,4 +6,5 @@
 :arrow_down: For the Gem installation use: `gem install perfecto-reporting`  
 
 Alternatively, download from [Perfecto-Reporting at rubygems.org](https://rubygems.org/gems/perfecto-reporting)  
+
 :information_source: For Selenium 3 use version 1.1.2 and above 
