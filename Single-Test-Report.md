@@ -8,7 +8,7 @@ GET | https://<**reporting-server**>/export/api/v1/test-executions/<**TEST_ID**>
 
 Add to header the  following parameters:   
 
-1. TENANTID: <**reporting-server**>  
+1. TENANTID: <**CQL_Name**>  
 2. Authorization: **Bearer** <**Your personal access token**> 
 <img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/PostRequestAPI.png" >
 
