@@ -11,7 +11,7 @@ Add to header the  following parameters:
 2. Authorization: **Bearer** <**Your personal access token**> 
 <img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/PostRequestAPI.png" >
 
-Example ():
+Example:
 
 ```
 {  
