@@ -12,9 +12,7 @@ Add to header the  following parameters:
 2. Authorization: **Bearer** <**Your personal access token**> 
 <img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/PostRequestAPI.png" >
 
- <button class="copy-button" data-clipboard-text="Copy Me!" title="Click to copy me.">
-    Copy to Clipboard
-  </button>
+
 Example ():
 
 ```
