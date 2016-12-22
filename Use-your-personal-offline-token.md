@@ -6,7 +6,7 @@ Use your personal offline token to retrieve an access token.
 
 Method | API | With body parameters
 ----|----------|---------------
-POST | https://<**CQL_Name**>.perfectomobile.com/services/v2.0/auth/access-token |offline_token= <**OFFLINE_TOKEN**>
+POST | https://<**CQL_Name**>.perfectomobile.com/services/  v2.0/auth/access-token |offline_token= <**OFFLINE_TOKEN**>
 
 For example:
 
