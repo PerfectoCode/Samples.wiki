@@ -7,8 +7,8 @@ Export your entire test execution content in JSON format. The export structure r
 ##2.	[Use your personal offline token to retrieve an access token](https://github.com/PerfectoCode/Samples/wiki/Use-your-personal-offline-token)
 
 ##3.	Use the desired API to export data:
-        * ggsrg
-    
+* Retrieving from the Reportium Client:
+        
 
 # APIs:
 
