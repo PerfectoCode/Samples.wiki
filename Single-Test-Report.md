@@ -1,9 +1,9 @@
 
 #####  Single test report (without commands)
 
-Method | API  | Sample
-----|----------|--------------- 
-GET | https://<**reporting-server**>/export/api/v1/test-executions/<**TEST_ID**> | 
+Method | API  
+----|----------
+GET | https://<**reporting-server**>/export/api/v1/test-executions/<**TEST_ID**>
 
 
 Add to header the  following parameters:   
