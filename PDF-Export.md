@@ -33,7 +33,7 @@ It contains:
 
 You can obtain the PDF by:
 
-1. Using the link to the right of the single test in the _Summary PDF Report_ (see above), or the link on the Reporting Library grid.
+1. Using the link to the right of the single test in the _Summary PDF Report_ (see above), or the test name in the Reporting Library grid.
 2. When displaying the online STR, use the **_Download PDF report_** menu item. 
 
 <img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/pdf_download_str.png" alt="PDF Download">
