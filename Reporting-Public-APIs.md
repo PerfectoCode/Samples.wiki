@@ -8,7 +8,7 @@ The export structure represents the test commands by execution order and include
 ####2.	[Use your personal offline token to retrieve an access token](https://github.com/PerfectoCode/Samples/wiki/Use-your-personal-offline-token)
 
 ####3.	Use the desired API to export data:
-* [Execution/driver Report (includes multiple tests/methods)](https://github.com/PerfectoCode/Samples/wiki/Execution-driver-Report)
+* [Execution/driver report (includes multiple tests/methods)](https://github.com/PerfectoCode/Samples/wiki/Execution-driver-Report)
 * [Single test report (without commands)](https://github.com/PerfectoCode/Samples/wiki/Single-Test-Report)
 * [Commands of a single test report](https://github.com/PerfectoCode/Samples/wiki/Single-Test-Commands)
         
