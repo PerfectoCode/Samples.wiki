@@ -1,5 +1,5 @@
 
-#####  single test execution with RTE-ID
+#####  Single test report (without commands)
 
 Method | API  | Sample
 ----|----------|--------------- 
