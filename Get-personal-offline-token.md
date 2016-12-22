@@ -6,7 +6,7 @@ Click *More -> Create security token* in the right top corner
 
 ####Step 2:
 Enter your password in the popup window and press the *Get new token* button
-<img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenstep2.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
+<img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenStep2.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
 
 ####Step 3:
 Get your access token:
