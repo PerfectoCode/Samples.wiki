@@ -3,6 +3,8 @@
  * [Templates](https://github.com/PerfectoCode/Templates)
  * [Community](https://community.perfectomobile.com/)
 * [Reporting](Reporting)
+ * Reporting Export
+     * [PDF Export](PDF-Export)
  * Java
     * [Download](Download-Java-Client)
       * [Direct download](Download-Java-Client#direct-download)
