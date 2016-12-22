@@ -7,7 +7,7 @@ GET | https://<**reporting-server**>/export/api/v1/test-executions | To filter b
 
 Add to header the  following parameters:
 <img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/PostRequestAPI.png" >
-![](https://www.youtube.com/watch?v=9TqUlGyWSEk&list=LLSkL0806Ahpx2sEkNgcIKUA&index=5)
+
 
 Example ():
 
