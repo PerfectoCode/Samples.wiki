@@ -13,7 +13,7 @@ Add to header the  following parameters:
 <img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/PostRequestAPI.png" >
 
 
-Example ():
+Example:
 
 ```
 {  
