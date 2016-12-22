@@ -49,10 +49,13 @@ Example ():
     ],
     "reportUrl" : "https://qatestlab.perfectomobile.com/nexperience/singletest/report...",
     "version" : "V2",
-    "uiOptions" : {
-        "strEnabled" : true
-    },
-    "duration" : NumberLong(30462)
+    "duration" : NumberLong(30462),
+    "meta": {
+         "createdAt": "1452419076769"
+         "apiVersion": "v1",
+         "userId": "abc@perfectomobile.com”,
+         "tenantId": "demo”
+     }
 }
 
 ```
