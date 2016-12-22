@@ -13,7 +13,7 @@ For example:
 <img border="10" src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenStep4.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
 
 
-#####Will result in the following json:
+####Will result in the following json:
 
 
 ```groovy
@@ -32,5 +32,5 @@ For example:
   }
 }
 ```
-#####access_token is the token you need.
+####access_token is the token you need.
 
