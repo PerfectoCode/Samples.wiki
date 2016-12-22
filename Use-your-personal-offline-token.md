@@ -15,7 +15,7 @@ For example:
 Will result in the following json:
 
 
-```groovy
+```
 {
    "data": {
     "access_token": "eyJhbGciOiJSUzI1N..."
