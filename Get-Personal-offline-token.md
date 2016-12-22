@@ -1,4 +1,4 @@
-Get an offline token from the Perfecto CQ Lab 
+Get your personal offline token from the Perfecto CQ Lab 
 
 ####Step 1:
 Click *More -> Create security token* in the right top cornar
