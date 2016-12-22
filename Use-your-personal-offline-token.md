@@ -1,3 +1,4 @@
+Use your personal offline token to retrieve an access token
 Access token has limited lifespan and expires after 12 hours.  
 Use the following http call to the Perfecto auth server:
 
