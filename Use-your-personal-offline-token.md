@@ -31,5 +31,5 @@ Will result in the following json:
   }
 }
 ```
-access_token is the token you need.
+**access_token** is the token you need.
 
