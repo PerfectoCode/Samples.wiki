@@ -1,0 +1,14 @@
+Get Offline token from the Perfecto CQ Lab 
+
+####Step 1:
+Click *More -> Create security token* in the right top cornar
+<img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenStep1.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
+
+####Step 2:
+Enter your password in the popup window
+<img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenstep2.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
+
+####Step 3:
+Get your access token:
+
+<img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/accessTokenStep3.png" alt="One Lab, One Script: Ensure Digital Quality Across Platforms">
