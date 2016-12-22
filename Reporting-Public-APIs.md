@@ -16,7 +16,7 @@ Export your entire test execution content in JSON format. The export structure r
 
 Method | API | Sample
 ----|----------|--------------- 
-GET | https://<**reporting-server**>/export/api/v1/test-executions?externalId[0]=<**LAB_ID**> 
+GET | https://<**reporting-server**>/export/api/v1/test-executions?externalId[0]=<**Driver execution id**> 
 
 #####  single test execution with RTE-ID
 
