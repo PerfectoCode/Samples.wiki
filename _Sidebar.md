@@ -5,6 +5,7 @@
 * [Reporting](Reporting)
  * Reporting Export
      * [PDF Export](PDF-Export)
+     * [Public APIs](Reporting-Public-APIs)
  * Java
     * [Download](Download-Java-Client)
       * [Direct download](Download-Java-Client#direct-download)
