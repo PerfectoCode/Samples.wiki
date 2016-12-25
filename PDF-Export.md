@@ -17,7 +17,8 @@ Obtain a URL to download this PDF by using the `reportPdfUrl` capability inside 
 ```java
 String reportPdfUrl = (String)(driver.getCapabilities().getCapability("reportPdfUrl"));
 ```
-
+You can use this URL in an API call in order to download the actual PDF file.
+For more information on how to use reporting public APIs, visit [Reporting public APIs](https://github.com/PerfectoCode/Samples/wiki/Reporting-Public-APIs) page.
 ## Single Test PDF Report
 The "Single Test PDF Report" contains all the details of a single test.
 
