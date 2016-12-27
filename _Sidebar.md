@@ -6,6 +6,11 @@
  * Reporting Export
      * [PDF Export](PDF-Export)
      * [Public APIs](Reporting-Public-APIs)
+        * Authentication
+            * [Get Offline Token](Reporting-Public-APIs#Get-your-personal-offline-token-from-the-Perfecto-CQ-Lab)
+            * [Use Offline Token](Reporting-Public-APIs#Use-your-personal-offline-token-to-retrieve-an-access-token)
+        * [Execution Driver Report](Reporting-Public-APIs#Execution/driver-report-(includes-multiple-tests/methods))
+        * [Single Test Commands](Reporting-Public-APIs#Commands-of-a-single-test-report)
  * Java
     * [Download](Download-Java-Client)
       * [Direct download](Download-Java-Client#direct-download)
