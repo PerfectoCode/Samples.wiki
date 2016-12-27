@@ -12,7 +12,7 @@ GET | https://<**reporting-server**>/export/api/v1/test-executions
  _Note: endExecutionTime parameter is optional and can be omitted_   
  * To filter by a specific driver execution append the following to the end of the base URL: ?externalId[0]=<*Driver execution id*>
 
-Add to header the  following parameters:   
+### Add to header the  following parameters:   
 
 1. TENANTID: <**CQL_Name**>  
 2. Authorization: **Bearer** <**Your personal access token**> 
