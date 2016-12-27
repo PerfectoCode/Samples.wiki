@@ -11,16 +11,14 @@ The export structure represents test commands by execution order and includes li
 * [Execution/driver report (includes multiple tests/methods)](https://github.com/PerfectoCode/Samples/wiki/Reporting-Public-APIs#1-executiondriver-report-includes-multiple-testsmethods)
 * [Commands of a single test report](https://github.com/PerfectoCode/Samples/wiki/Reporting-Public-APIs#2-commands-of-a-single-test-report)
         
-
-
-
-
-
-
-
-
-
-
+   
+   
+   
+   
+   
+   
+   
+   
 
 ##1. Get your personal offline token from the Perfecto CQ Lab 
 ***
