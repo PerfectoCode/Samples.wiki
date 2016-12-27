@@ -34,18 +34,11 @@ Get your access token:
 Click the *Copy to clipboard* link and save your new access token 
 
 
-<br>
-<br>
-<br>
-<br>
-
-
 
 ##2. Use your personal offline token to retrieve an access token  
 ***
 Access token has limited lifespan and expires after 12 hours.  
 Use the following http call to the Perfecto auth server:
-
 
 
 Method | API | With body parameters
