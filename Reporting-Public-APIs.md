@@ -90,16 +90,17 @@ Method | API
 GET | https://<**reporting-server**>/export/api/v1/test-executions 
 
 
-##### Optional URL Parameters
+### Parameters
 
-Add the following optional parameters to the URL to limit the amount of data returned in the list of executions.
-* To filter the data to a specific date range append the following parameter(s): 
-    * startExecutionTime[0]=<*milliseconds*>
-    * endExecutionTime[0]=<*milliseconds*>  
-**Note:** _endExecutionTime_ parameter may be omitted - and the data will be provided starting from the _startExecutionTime_ until the last execution time.  
+Add the following parameters to the URL to limit returned executions.
 
-* To filter the data to a specific driver execution append the following parameter:
-    * externalId[0]=<*Driver execution id*>
+
+Name | Value | Description 
+----|----------|----------
+startExecutionTime[0]  | <Unix time> |The start time, in milliseconds from midnight January 1, 1970 - [Epoch/Unix Time](http://www.epochconverter.com/) 
+endExecutionTime[0]  | <Unix time> |The end time, in milliseconds from midnight January 1, 1970 - [Epoch/Unix Time](http://www.epochconverter.com/) 
+externalId[0]  | <Driver execution id> |Filter the data to a specific driver execution
+
 
 ##### Add to header the  following parameters:   
 
