@@ -2,7 +2,7 @@ Export your entire test execution content in JSON format.
 The export structure represents test commands by execution order and includes links to all artifacts (can be downloaded via the links to them): video, screenshots, device logs, PCAP files, vitals and PDF reports (Summary PDF, Single Test Report PDF).
 
 #### Using the API, requires the following steps:
-###1. Get your personal offline token from the Perfecto CQ Lab 
+##1. Get your personal offline token from the Perfecto CQ Lab 
 ***
 
 #####Step 1:
@@ -22,7 +22,7 @@ Get your access token:
 Click the *Copy to clipboard* link and save your new access token 
 
 
-###2. Use your personal offline token to retrieve an access token  
+##2. Use your personal offline token to retrieve an access token  
 ***
 Access token has limited lifespan and expires after 12 hours.  
 Use the following http call to the Perfecto auth server:
@@ -62,9 +62,9 @@ Will result in the following json:
 
 
 
-###3.	Use the desired API to export data:
+##3.	Use the desired API to export data:
 ***
-####1. Execution/driver report (includes multiple tests/methods)
+###1. Execution/driver report (includes multiple tests/methods)
 Get test executions in your lab
 
 Method | API 
@@ -190,7 +190,7 @@ Example:
 
 
 
-####2. Commands of a single test report
+###2. Commands of a single test report
 
 
 Method | API 
