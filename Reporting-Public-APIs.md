@@ -9,7 +9,7 @@ The export structure represents test commands by execution order and includes li
 
 ####3.	Use the desired API to export data:
 * [Execution/driver report (includes multiple tests/methods)](https://github.com/PerfectoCode/Samples/wiki/Reporting-Public-APIs#1-executiondriver-report-includes-multiple-testsmethods)
-* [Commands of a single test report](https://github.com/PerfectoCode/Samples/wiki/Single-Test-Commands)
+* [Commands of a single test report](https://github.com/PerfectoCode/Samples/wiki/Reporting-Public-APIs#2-commands-of-a-single-test-report)
         
 
 
