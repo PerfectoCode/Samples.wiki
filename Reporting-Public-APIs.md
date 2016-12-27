@@ -51,6 +51,13 @@ Get your access token:
 Click the *Copy to clipboard* link and save your new access token 
 
 
+<br>
+<br>
+<br>
+<br>
+
+
+
 ##2. Use your personal offline token to retrieve an access token  
 ***
 Access token has limited lifespan and expires after 12 hours.  
@@ -89,6 +96,10 @@ Will result in the following json:
 **access_token** property is the token you need.
 
 
+<br>
+<br>
+<br>
+<br>
 
 
 ##3.	Use the desired API to export data:
@@ -218,7 +229,10 @@ Example:
 }
 ```
 
-
+<br>
+<br>
+<br>
+<br>
 
 ###2. Commands of a single test report
 
