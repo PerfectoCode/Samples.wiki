@@ -72,7 +72,7 @@ Method | API
 GET | https://<**reporting-server**>/export/api/v1/test-executions 
 
 
-### Optional URL Parameters
+##### Optional URL Parameters
 
 Add the following optional parameters to the URL to limit the amount of data returned in the list of executions.
 * To filter the data to a specific date range append the following parameter(s): 
@@ -83,7 +83,7 @@ Add the following optional parameters to the URL to limit the amount of data ret
 * To filter the data to a specific driver execution append the following parameter:
     * externalId[0]=<*Driver execution id*>
 
-### Add to header the  following parameters:   
+##### Add to header the  following parameters:   
 
 1. TENANTID: <**CQL_Name**>  
 2. Authorization: **Bearer** <**Your personal access token**> 
