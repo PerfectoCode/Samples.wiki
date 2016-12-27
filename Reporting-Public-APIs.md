@@ -93,7 +93,7 @@ Will result in the following json:
   }
 }
 ```
-**access_token** property is the token you need.
+The **access_token** property is the token you need. Save it to use later in the API calls.
 
 
 <br>
@@ -105,7 +105,7 @@ Will result in the following json:
 ##3.	Use the desired API to export data:
 ***
 ###1. Execution/driver report (includes multiple tests/methods)
-Get test executions in your lab
+Retrieves a list of the test executions in your lab
 
 Method | API 
 ----|----------
@@ -114,7 +114,7 @@ GET | https://<**reporting-server**>/export/api/v1/test-executions
 
 #### Parameters
 
-Add the following parameters to the URL to limit returned executions.
+The following parameters can be used to the URL to limit the number of returned executions.
 
 
 Name | Value | Description 
@@ -123,8 +123,9 @@ startExecutionTime[0]  |  **<**Unix time**>**  |  The start time, in millisecond
 endExecutionTime[0]  |  **<**Unix time**>**  |  The end time, in milliseconds from midnight January 1, 1970 - [Epoch/Unix Time](http://www.epochconverter.com/) 
 externalId[0]  |  **<**Driver execution id**>**  |  Filter the data to a specific driver execution
 
+**Note:** The _endExecutionTime_ parameter is only relevant if the _startExecutionTime_ is included.
 
-##### Add to header the  following parameters:   
+##### Add the following parameters to the header section of the request:   
 
 1. TENANTID: <**CQL_Name**>  
 2. Authorization: **Bearer** <**Your personal access token**> 
@@ -243,7 +244,7 @@ GET | https://<**reporting-server**>/export/api/v1/test-executions/<**TEST_ID**>
 
 
 
-Add to header the  following parameters:   
+##### Add the following parameters to the header section of the request::   
 
 1.    TENANTID: <**CQL_Name**>  
 2.    Authorization: **Bearer** <**Your personal access token**> 
