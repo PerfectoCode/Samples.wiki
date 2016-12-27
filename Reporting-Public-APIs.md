@@ -5,7 +5,7 @@ The export structure represents test commands by execution order and includes li
 ####1.	[Get your personal offline token from the Perfecto CQ Lab](https://github.com/PerfectoCode/Samples/wiki/Reporting-Public-APIs#1-get-your-personal-offline-token-from-the-perfecto-cq-lab) 
 
 
-####2.	[Use your personal offline token to retrieve an access token](https://github.com/PerfectoCode/Samples/wiki/Use-your-personal-offline-token)
+####2.	[Use your personal offline token to retrieve an access token](https://github.com/PerfectoCode/Samples/wiki/Reporting-Public-APIs#2-use-your-personal-offline-token-to-retrieve-an-access-token)
 
 ####3.	Use the desired API to export data:
 * [Execution/driver report (includes multiple tests/methods)](https://github.com/PerfectoCode/Samples/wiki/Execution-driver-Report)
