@@ -60,7 +60,7 @@ Will result in the following json:
 
 
 
-####3.	Use the desired API to export data:
+###3.	Use the desired API to export data:
 * [Execution/driver report (includes multiple tests/methods)](https://github.com/PerfectoCode/Samples/wiki/Execution-driver-Report)
 * [Commands of a single test report](https://github.com/PerfectoCode/Samples/wiki/Single-Test-Commands)
         
