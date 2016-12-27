@@ -1,7 +1,31 @@
-Export your entire test execution content in JSON format.  
-The export structure represents test commands by execution order and includes links to all artifacts (can be downloaded via the links to them): video, screenshots, device logs, PCAP files, vitals and PDF reports (Summary PDF, Single Test Report PDF).
+Use the Reporting HTTP API to retrieve your entire test execution content in JSON format. There are two types of test execution data that can be retrieved - 
 
-## Using the API, requires the following steps:
+* __Execution Driver Report__ - presents a list of all executions performed. This report includes links to all artifacts (can be downloaded via the links to them): video, screenshots, device logs, PCAP files, vitals and PDF reports (Summary PDF, Single Test Report PDF).
+
+* __Single Test Commands Report__ - presents the test commands of a particular test execution. The test commands are presented according to their execution order and includes the metadata (time and length of execution) for the test execution.
+
+## Reporting API Terminology
+
+Using the Reporting API requires that you be acquainted with some information:
+
+* _Reporting Server_ - Perfecto Reporting information is stored in a repository on the _reporting server_. The URI of the reporting server depends on the name of the Perfecto CQ Lab you work with and its geographic location. See the table below to identify the relevant reporting server.
+
+| Geographic Location | Reporting Server Address
+|----------|---------|
+| United States | https://**<_Perfecto Lab_>**.reporting-01.perfectomobile.com |
+| Europe | https://**<_Perfecto Lab_>**.reporting-12.perfectomobile.com |
+| Australia | https://**<_Perfecto Lab_>**.reporting-12.perfectomobile.com |
+
+* _Driver Execution ID_ - Each execution has a unique identifier. To obtain the id for a particular execution use the following code sequence in your automation script:
+
+```
+Capabilities capabilities = driver.getCapabilities();
+String executionId = (String) capabilities.getCapability("executionId");
+```
+
+* _Access Token_ - Part of the Perfecto Lab security controls. This is a token derived from the user's security token and provides authentication for accessing the reporting information from the reporting server. The _access token_ is valid for only 12 hours and a new token would need to be generated after this period.
+
+## Using the API, involves the following steps:
 ####1.	[Get your personal offline token from the Perfecto CQ Lab](https://github.com/PerfectoCode/Samples/wiki/Reporting-Public-APIs#1-get-your-personal-offline-token-from-the-perfecto-cq-lab) 
 
 
