@@ -12,6 +12,7 @@ The export structure represents test commands by execution order and includes li
 * [Commands of a single test report](https://github.com/PerfectoCode/Samples/wiki/Reporting-Public-APIs#2-commands-of-a-single-test-report)
         
    
+## Detailed Steps:
 
 ##1. Get your personal offline token from the Perfecto CQ Lab 
 ***
