@@ -90,7 +90,7 @@ Method | API
 GET | https://<**reporting-server**>/export/api/v1/test-executions 
 
 
-### Parameters
+#### Parameters
 
 Add the following parameters to the URL to limit returned executions.
 
