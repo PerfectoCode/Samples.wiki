@@ -12,24 +12,6 @@ The export structure represents test commands by execution order and includes li
 * [Commands of a single test report](https://github.com/PerfectoCode/Samples/wiki/Reporting-Public-APIs#2-commands-of-a-single-test-report)
         
    
-   
-   
-   
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-
-   
-   
-   
 
 ##1. Get your personal offline token from the Perfecto CQ Lab 
 ***
@@ -89,7 +71,7 @@ Will result in the following json:
     },
     "modelVersion": "1.0",
     "productVersion": "master",
-    "tenantId": "qatestlab"
+    "tenantId": "MyTenantID"
   }
 }
 ```
@@ -136,7 +118,7 @@ Example:
 {  
    "resources":[  
       {  
-         "id":"57f612f1c6c46111b02db953",
+         "id":"sklghjfwekrghslkdfghsdjgh",
          "name":"Demo execution #3",
          "owner":"devuser1",
          "startTime":1475744497630,
@@ -172,7 +154,7 @@ Example:
                         "name":"VNetwork",
                         "script":"2G Strong",
                         "custom":{  
-                           "persona":"Giltal",
+                           "persona":"GilPalTam",
                            "value":"3G LTE Poor"
                         },
                         "standard":{  
@@ -223,8 +205,8 @@ Example:
    "meta":{  
       "createdAt":"1452419076769",
       "apiVersion":"v1",
-      "userId":"abc@perfectomobile.com",
-      "tenantId":"demo"
+      "userId":"MyUserID@perfectomobile.com",
+      "tenantId":"MyTenantID"
    }
 }
 ```
@@ -336,8 +318,8 @@ Example:
    "meta":{  
       "createdAt":"1452419076769",
       "apiVersion":"v1",
-      "userId":"abc@perfectomobile.com",
-      "tenantId":"demo"
+      "userId":"MyUserID@perfectomobile.com",
+      "tenantId":"MyTenantID"
    }
 }
 ```
