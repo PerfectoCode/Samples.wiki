@@ -64,7 +64,7 @@ Will result in the following json:
 
 ###3.	Use the desired API to export data:
 ***
-* Execution/driver report (includes multiple tests/methods)
+####1. Execution/driver report (includes multiple tests/methods)
 Get test executions in your lab
 
 Method | API 
