@@ -8,6 +8,7 @@ GET | https://<**reporting-server**>/export/api/v1/test-executions
 
 ### Optional URL Parameters
  * To filter by date range append the following to the end of the base URL: <br> ?startExecutionTime[0]=<*milliseconds*><br>&endExecutionTime[0]=<*milliseconds*>   
+
  _Note: endExecutionTime parameter is optional and can be omitted_   
  * To filter by a specific driver execution append the following to the end of the base URL: ?externalId[0]=<*Driver execution id*>
 
