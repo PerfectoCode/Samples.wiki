@@ -23,6 +23,7 @@ Click the *Copy to clipboard* link and save your new access token
 
 
 ###2. Use your personal offline token to retrieve an access token.  
+***
 Access token has limited lifespan and expires after 12 hours.  
 Use the following http call to the Perfecto auth server:
 
@@ -62,6 +63,7 @@ Will result in the following json:
 
 
 ###3.	Use the desired API to export data:
+***
 * [Execution/driver report (includes multiple tests/methods)](https://github.com/PerfectoCode/Samples/wiki/Execution-driver-Report)
 * [Commands of a single test report](https://github.com/PerfectoCode/Samples/wiki/Single-Test-Commands)
         
