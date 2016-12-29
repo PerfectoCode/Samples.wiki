@@ -124,11 +124,14 @@ endExecutionTime[0]  |  **<**Unix time**>**  |  The end time, in milliseconds fr
 externalId[0]  |  **<**Driver execution id**>**  |  Filter the data to a specific driver execution
 
 **Note:** The _endExecutionTime_ parameter is only relevant if the _startExecutionTime_ is included.
+#### Headers
+##### Add the following to the header section of the request:   
 
-##### Add the following parameters to the header section of the request:   
+Name | Value 
+----|---------
+TENANTID |<**CQL_Name**>
+Authorization |**Bearer** <**Your personal access token**> 
 
-1. TENANTID: <**CQL_Name**>  
-2. Authorization: **Bearer** <**Your personal access token**> 
 <img src="https://raw.githubusercontent.com/wiki/PerfectoCode/Samples/img/PostRequestAPI.png" >
 
 Example:
