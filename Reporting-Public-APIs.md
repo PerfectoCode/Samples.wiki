@@ -147,6 +147,7 @@ Example:
          "endTime":1475744500321,
          "uxDuration":2164,
          "status":"PASSED",
+         "externalId": "9e680d09-ee43-4ba6-ae65-5c18a0debab7",
          "platforms":[  
             {  
                "deviceId":"#456",
