@@ -125,7 +125,7 @@ externalId[0]  |  **<**Driver execution id**>**  |  Filter the data to a specifi
 
 **Note:** The _endExecutionTime_ parameter is only relevant if the _startExecutionTime_ is included.
 #### Headers
-##### Add the following header to the request:   
+##### Add the following headers to the request:   
 
 Name | Value 
 ----|---------
