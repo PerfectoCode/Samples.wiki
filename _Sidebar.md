@@ -11,6 +11,7 @@
             * [Use Offline Token](Reporting-Public-APIs#2-use-your-personal-offline-token-to-retrieve-an-access-token)
         * [Execution Driver Report](Reporting-Public-APIs#1-executiondriver-report-includes-multiple-testsmethods)
         * [Single Test Commands](Reporting-Public-APIs#2-commands-of-a-single-test-report)
+     * [Code sample](Reporting-Public-APIs-Code-Sample)
  * Java
     * [Download](Download-Java-Client)
       * [Direct download](Download-Java-Client#direct-download)
