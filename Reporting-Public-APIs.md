@@ -114,7 +114,7 @@ GET | https://<**reporting-server**>/export/api/v1/test-executions
 
 #### Parameters
 
-The following parameters can be added to the URL to limit the number of returned executions.
+The following URL query parameters can be added to the URL to limit the number of returned executions.
 
 
 Name | Value | Description 
