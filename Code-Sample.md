@@ -1,3 +1,4 @@
+For full working sample, use the [code from the samples repository](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Java/export-api-sample).
 ```java
 public class Main {
     public static final String CQL_NAME = "demo";
