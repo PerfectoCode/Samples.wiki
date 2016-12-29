@@ -1,4 +1,22 @@
 ```java
+public class Main {
+    public static final String CQL_NAME = "demo";
+
+    // Use this for US
+    public static final String REPORTING_SERVER_URL = "https://" + CQL_NAME + ".reporting-01.perfectomobile.com";
+
+    // Use this for Europe
+    // public static final String REPORTING_SERVER_URL = "https://" + CQL_NAME + ".reporting-12.perfectomobile.com";
+
+    public static final String OFFLINE_TOKEN = "MY_CQ_LAB_OFFLINE_TOKEN";
+
+    public static final String CQL_SERVER_URL = "https://" + CQL_NAME + ".perfectomobile.com";
+
+    public static void main(String[] args) throws Exception {
+        HttpClient httpClient = HttpClientBuilder.create().build();
+        Gson gson = new Gson();
+        String accessToken;
+
         // Use your personal offline token to retrieve an access token
         HttpPost tokenPost = new HttpPost(new URI(CQL_SERVER_URL + "/services/v2.0/auth/access-token"));
         tokenPost.setEntity(new UrlEncodedFormEntity(Collections.singletonList(new BasicNameValuePair("offline_token", OFFLINE_TOKEN))));
@@ -61,4 +79,11 @@
         } else {
             EntityUtils.consumeQuietly(getPdfResponse.getEntity());
         }
+    }
+
+    public static void addDefaultRequestHeaders(HttpRequestBase request, String accessToken) {
+        request.addHeader("TENANTID", CQL_NAME);
+        request.addHeader("Authorization", "Bearer " + accessToken);
+    }
+}
 ```
