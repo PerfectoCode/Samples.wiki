@@ -1,4 +1,4 @@
-For full working sample, use the [code from the samples repository](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Java/export-api-sample).
+For full working sample, use the [code here](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Java/export-api-sample).
 ```java
 public class Main {
     public static final String CQL_NAME = "demo";
@@ -42,7 +42,7 @@ public class Main {
         String driverExecutionId = executionsEntity.getAsJsonArray("resources").get(0).getAsJsonObject().get("externalId").getAsString();
         int timeZoneOffsetMinutes = TimeZone.getDefault().getOffset(System.currentTimeMillis()) / (60 * 1000);
 
-        // Retrieves a list of commands of a test
+        // Retrieves a list of commands for a test
         HttpGet getCommands = new HttpGet(new URI(REPORTING_SERVER_URL + "/export/api/v1/test-executions/" + testId + "/commands"));
         addDefaultRequestHeaders(getCommands, accessToken);
         System.out.println(getCommands);
@@ -50,7 +50,7 @@ public class Main {
         JsonObject commandsEntity = gson.fromJson(new InputStreamReader(getCommandsResponse.getEntity().getContent()), JsonObject.class);
         System.out.println("List of commands response:\n" + commandsEntity.toString());
 
-        // Retrieves summary PDF report an execution (can contain several tests)
+        // Retrieves summary PDF report for an execution (can contain several tests)
         uriBuilder = new URIBuilder(REPORTING_SERVER_URL + "/export/api/v1/test-executions/pdf");
         uriBuilder.addParameter("externalId[0]", driverExecutionId);
         uriBuilder.addParameter("timeZoneOffsetMinutes", Integer.toString(timeZoneOffsetMinutes));
