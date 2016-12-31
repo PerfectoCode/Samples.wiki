@@ -33,8 +33,10 @@ String executionId = (String) capabilities.getCapability("executionId");
 
 ####3.	Use the desired API to export data:
 * [Execution/driver report (includes multiple tests/methods)](https://github.com/PerfectoCode/Samples/wiki/Reporting-Public-APIs#1-executiondriver-report-includes-multiple-testsmethods)
-* [Commands of a single test report](https://github.com/PerfectoCode/Samples/wiki/Reporting-Public-APIs#2-commands-of-a-single-test-report)
+* [Commands of a single test report](https://github.com/PerfectoCode/Samples/wiki/Reporting-Public-APIs#2-commands-of-a-single-test-report)  
         
+## Code Sample
+[Java code sample](https://github.com/PerfectoCode/Samples/wiki/Code-Sample  )
    
 ## Detailed Steps:
 
