@@ -12,9 +12,9 @@ Using the Reporting API requires that you be acquainted with some information:
 
 | Geographic Location | Reporting Server Address
 |----------|---------|
-| United States | https://**<_Perfecto Lab_>**.reporting-01.perfectomobile.com |
-| Europe | https://**<_Perfecto Lab_>**.reporting-12.perfectomobile.com |
-| Australia | https://**<_Perfecto Lab_>**.reporting-12.perfectomobile.com |
+| United States | https://**<_CQL_NAME_>**.reporting-01.perfectomobile.com |
+| Europe | https://**<_CQL_NAME_>**.reporting-12.perfectomobile.com |
+| Australia | https://**<_CQL_NAME_>**.reporting-12.perfectomobile.com |
 
 * _Driver Execution ID_ - Each execution has a unique identifier. To obtain the id for a particular execution use the following code sequence in your automation script:
 
