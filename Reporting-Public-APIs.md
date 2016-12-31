@@ -8,6 +8,7 @@ Use the Reporting HTTP API to retrieve your entire test execution content in JSO
 
 Using the Reporting API requires that you be acquainted with some information:
 
+* _CQL_NAME_ - For example https://demo.perfectomobile.com CQL_NAME=demo
 * _Reporting Server_ - Perfecto Reporting information is stored in a repository on the _reporting server_. The URI of the reporting server depends on the name of the Perfecto CQ Lab you work with and its geographic location. See the table below to identify the relevant reporting server.
 
 | Geographic Location | Reporting Server Address
