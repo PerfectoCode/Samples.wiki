@@ -12,6 +12,7 @@
         * [Execution Driver Report](Reporting-Public-APIs#1-executiondriver-report-includes-multiple-testsmethods)
         * [Single Test Commands](Reporting-Public-APIs#2-commands-of-a-single-test-report)
      * [Samples](Code-Sample)
+        * [Export API](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Java/export-api-sample)
  * Java
     * [Download](Download-Java-Client)
       * [Direct download](Download-Java-Client#direct-download)
