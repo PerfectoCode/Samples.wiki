@@ -122,8 +122,8 @@ The following URL query parameters can be added to the URL to limit the number o
 
 Name | Value | Description 
 ----|----------|----------
-startExecutionTime[0]  |  **<**Unix time**>**  |  The start time, in milliseconds from midnight January 1, 1970 - [Epoch/Unix Time](http://www.epochconverter.com/) 
-endExecutionTime[0]  |  **<**Unix time**>**  |  The end time, in milliseconds from midnight January 1, 1970 - [Epoch/Unix Time](http://www.epochconverter.com/) 
+startExecutionTime[0]  |  **<**Unix time**>**  |  The start time, in milliseconds from midnight January 1, 1970 GMT - [Epoch/Unix Time](http://www.epochconverter.com/) 
+endExecutionTime[0]  |  **<**Unix time**>**  |  The end time, in milliseconds from midnight January 1, 1970 - GMT [Epoch/Unix Time](http://www.epochconverter.com/) 
 externalId[0]  |  **<**Driver execution id**>**  |  Filter the data to a specific driver execution
 
 **Note:** The _endExecutionTime_ parameter is only relevant if the _startExecutionTime_ is included.
