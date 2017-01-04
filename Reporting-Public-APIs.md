@@ -126,7 +126,12 @@ startExecutionTime[0]  |  **<**Unix time**>**  |  The start time, in millisecond
 endExecutionTime[0]  |  **<**Unix time**>**  |  The end time, in milliseconds from midnight January 1, 1970 - GMT [Epoch/Unix Time](http://www.epochconverter.com/) 
 externalId[0]  |  **<**Driver execution id**>**  |  Filter the data to a specific driver execution
 
-**Note:** The _endExecutionTime_ parameter is only relevant if the _startExecutionTime_ is included.
+**Notes:** 
+
+* The _endExecutionTime_ parameter is only relevant if the _startExecutionTime_ is included.
+* If using the [Epoch Converter tool](http://www.epochconverter.com/) to generate the _Unix time_ - convert the resulting time to milliseconds by multiplying the result by 1000.
+* To programmatically convert human readable dates to _Unix time_ use the information provided at the end of the [Epoch Converter page](http://www.epochconverter.com/) under the heading **_Convert from human readable date to epoch_**, but do not divide the result by 1000 to maintain the millisecond Unix time value.
+
 #### Headers
 ##### Add the following headers to the request:   
 
