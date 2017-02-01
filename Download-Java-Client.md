@@ -34,6 +34,12 @@ Click on the latest version and download the `reportium-allure-integration-<vers
 
 ...
 
+<properties>        
+    <reportium-sdk.version>1.1.10</reportium-sdk.version>
+</properties>
+
+...
+
 <!-- Reportium SDK -->
 <dependency>
     <groupId>com.perfecto.reporting-sdk</groupId>
