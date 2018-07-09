@@ -2,7 +2,7 @@
 
 Complete the below to easily get started with Reporting.
 
-:information_source: Click [here](https://github.com/PerfectoCode/Samples/tree/master/Reporting/Ruby/test-unit) for a complete sample.
+:information_source: Click [here](https://github.com/PerfectoCode/Reporting-Samples/tree/master/Ruby/test-unit) for a complete sample.
 
 :information_source: The below snippets are a standalone script that does not use any execution testing framework.
 
@@ -25,8 +25,9 @@ def create_reportium_client
   perfectoExecutionContext = PerfectoExecutionContext.new(
     PerfectoExecutionContext::PerfectoExecutionContextBuilder
       .withProject(Project.new('Reporting SDK Ruby', '1')) # Optional
-      .withJob(Job.new('Ruby Job', 1)) # Optional
+      .withJob(Job.new('Ruby Job', 1).withBranch('branch_name')) # Optional
       .withContextTags('Test tag1', 'Test tag2', 'Test tag3') # Optional
+      .withCustomFields(CustomField.new('field_key', 'field_val')) # Optional
       .withWebDriver(@driver)
       .build)
 
@@ -46,7 +47,7 @@ Separate your test into actions using _test steps_.
 
 ```Ruby
 …//selenium code
-@reportiumClient.testStep('Step1: navigate to google')
+@reportiumClient.stepStart('Step1: navigate to google')
 …//selenium code
 ```
 
